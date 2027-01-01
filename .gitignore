@@ -4,3 +4,12 @@
 ~$*
 ~WRL*.tmp
 .vscode/
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.odt
+*.ods
+*.odp
+*.tmp
+*.zip

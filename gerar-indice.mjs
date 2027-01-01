@@ -37,7 +37,7 @@ const CONFIG = {
 
   extensoes: ['.pdf'],
 
-  // Arquivos com estes termos no nome NUNCA são publicados nem renomeados.
+  // Arquivo ou pasta com estes termos no nome impede a geração do índice.
   bloqueio: [/gabarito/i, /professor/i, /respostas?/i, /docente/i, /_priv/i, /notas/i, /controle/i],
 };
 
@@ -58,7 +58,6 @@ for (const chave of Object.keys(nomes)) {
   delete nomes[chave];
 }
 
-const bloqueados = [];
 const renomeados = [];
 
 function paraSlug(texto) {
@@ -118,11 +117,6 @@ function lerArquivos(dir) {
   return readdirSync(dir, { withFileTypes: true })
     .filter((d) => d.isFile() && !d.name.startsWith('_') && !d.name.startsWith('.'))
     .filter((d) => CONFIG.extensoes.includes(extname(d.name).toLowerCase()))
-    .filter((d) => {
-      const proibido = CONFIG.bloqueio.some((re) => re.test(d.name));
-      if (proibido) bloqueados.push(join(dir, d.name));
-      return !proibido;
-    })
     .map((d) => {
       const arquivo = normalizar(dir, d.name, false);
       const caminho = join(dir, arquivo);
@@ -478,6 +472,8 @@ ${secoes}
   });
   window.addEventListener('hashchange', function () {
     campo.value = '';
+    // Ao sair da disciplina, o filtro volta para "Todos".
+    [].forEach.call(document.querySelectorAll('.filtros button'), function (b) { b.setAttribute('aria-pressed', String(!b.dataset.tipo)); });
     var atual = mostrar();
     window.scrollTo(0, 0);
     if (atual) atual.querySelector('h2').focus({ preventScroll: true });
@@ -494,6 +490,31 @@ ${secoes}
 /* EXECUCAO                                                            */
 /* ------------------------------------------------------------------ */
 
+// Tudo o que está na pasta vai para o GitHub (e fica público), mesmo sem aparecer no
+// índice. Por isso, um arquivo indevido interrompe o script antes de qualquer mudança.
+function procurarIndevidos(dir) {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
+    const caminho = join(dir, d.name);
+    const motivo = CONFIG.bloqueio.some((re) => re.test(d.name)) ? 'nome bloqueado'
+      : d.isDirectory() ? ''
+      : !d.isFile() || extname(d.name).toLowerCase() !== '.pdf' ? 'não é PDF' : '';
+    if (motivo) return [{ caminho, motivo }];
+    return d.isDirectory() ? procurarIndevidos(caminho) : [];
+  });
+}
+
+const indevidos = procurarIndevidos(CONFIG.pastaRaiz);
+if (indevidos.length) {
+  const [forte, normal] = process.stderr.isTTY ? ['\x1b[1;41;97m', '\x1b[0m'] : ['', ''];
+  const linha = '!'.repeat(64);
+  console.error(`\n${linha}\n${forte} ERRO: o índice NÃO foi gerado. ${normal}\n${linha}\n`);
+  indevidos.forEach((x) => console.error(`  >>> ${forte}${x.caminho}${normal}  (${x.motivo})`));
+  console.error('\nTire estes itens da pasta "disciplinas/" (ou mude o nome, se for material normal)');
+  console.error('e rode o script de novo. NÃO envie nada para o GitHub antes disso.\n');
+  process.exit(1);
+}
+
 const disciplinas = coletar();
 
 writeFileSync(CONFIG.saida, render(disciplinas, lerSemestre()), 'utf8');
@@ -506,11 +527,5 @@ disciplinas.forEach((d) => console.log(`  - ${d.titulo}: ${d.modulos.length} mod
 if (renomeados.length) {
   console.log(`\n[renomeado] ${renomeados.length} item(ns) ajustado(s) para URL segura:`);
   renomeados.forEach((r) => console.log(`  - ${r}`));
-}
-
-if (bloqueados.length) {
-  console.log(`\n[bloqueado] ${bloqueados.length} arquivo(s) NAO publicado(s):`);
-  bloqueados.forEach((f) => console.log(`  - ${f}`));
-  console.log('  Mova estes arquivos para o repositorio privado do professor.');
 }
 console.log('');

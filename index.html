@@ -1525,6 +1525,8 @@
   });
   window.addEventListener('hashchange', function () {
     campo.value = '';
+    // Ao sair da disciplina, o filtro volta para "Todos".
+    [].forEach.call(document.querySelectorAll('.filtros button'), function (b) { b.setAttribute('aria-pressed', String(!b.dataset.tipo)); });
     var atual = mostrar();
     window.scrollTo(0, 0);
     if (atual) atual.querySelector('h2').focus({ preventScroll: true });

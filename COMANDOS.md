@@ -56,7 +56,17 @@ Troque `minha-mudanca` por um nome curto, sem espaços nem acentos, como `novo-p
    "disciplinas/redes-de-computadores/rc-14-lista-enderecos-ip.pdf": "Lista: Endereços IP",
    ```
 
-O script **não lista** arquivos com `gabarito`, `professor`, `resposta`, `docente`, `_priv`, `notas` ou `controle` no nome, e avisa com `[bloqueado]`. **Atenção:** o arquivo continua na pasta e seria publicado mesmo assim. Tire-o da pasta antes de enviar. Se for um material normal com uma dessas palavras no tema, mude o nome.
+### Quando o script para com `ERRO`
+
+A pasta `disciplinas/` só pode ter PDFs. Se houver outro tipo de arquivo, ou um arquivo ou pasta com `gabarito`, `professor`, `resposta`, `docente`, `_priv`, `notas` ou `controle` no nome, o script **mostra o caminho, não gera o índice e termina com erro**.
+
+- Tire o item indicado de dentro de `disciplinas/` e guarde fora do repositório.
+- Se for um material normal com uma dessas palavras no tema, mude o nome.
+- Rode o comando de novo. **Não envie nada para o GitHub enquanto der erro.**
+
+Isso vale também para arquivos escondidos que o computador cria, como `desktop.ini`, `Thumbs.db` ou `.DS_Store`: apague-os.
+
+O script olha só os **nomes**. Ele não lê o conteúdo dos PDFs, então a conferência página por página continua necessária.
 
 ## Trocar um PDF existente
 
