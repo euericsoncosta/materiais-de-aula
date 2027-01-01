@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Materiais de aula</title>
+<meta name="description" content="Apostilas, slides e exercícios em PDF.">
+<style>
+  :root{--fundo:#f5f7fa;--cartao:#fff;--texto:#17212b;--suave:#4a5968;--borda:#d5dce4;--controle:#6b7a89;--sobre:#fff;--foco:#17212b}
+  @media (prefers-color-scheme:dark){
+    :root{--fundo:#0f141a;--cartao:#19212b;--texto:#e9eff5;--suave:#adbac7;--borda:#2e3a47;--controle:#7d8c9b;--sobre:#0f141a;--foco:#fff}
+  }
+  [style]{--cor:var(--claro)}
+  @media (prefers-color-scheme:dark){[style]{--cor:var(--escuro)}}
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{margin:0;background:var(--fundo);color:var(--texto);font:1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+  .pagina{max-width:60rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+  h1{font-size:1.75rem;line-height:1.2;margin:0}
+  h1 a{color:inherit;text-decoration:none}
+  .orientacao{margin:.25rem 0 1rem;color:var(--suave)}
+  label{display:block;font-weight:600;margin-bottom:.35rem}
+  #busca{width:100%;min-height:3.25rem;padding:0 1rem;font:inherit;font-size:1.0625rem;color:inherit;background:var(--cartao);border:2px solid var(--controle);border-radius:.75rem}
+  :focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+  ul,ol{list-style:none;margin:0;padding:0}
+  .cartoes{display:grid;gap:.75rem;margin-top:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+  .cartoes li{display:flex}
+  .cartao{display:flex;flex-direction:column;justify-content:center;width:100%;min-height:6rem;padding:1rem 1.25rem;text-decoration:none;color:inherit;background:var(--cartao);border:1px solid var(--borda);border-left:.6rem solid var(--cor);border-radius:.75rem}
+  .cartao:hover{border-color:var(--cor)}
+  .cartao-nome{font-size:1.25rem;font-weight:700;color:var(--cor);line-height:1.3}
+  .cartao-total{color:var(--suave)}
+  .voltar{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:.75rem;padding-right:1rem;color:var(--cor);font-weight:600}
+  h2{font-size:1.5rem;line-height:1.25;margin:.25rem 0 .75rem;padding-bottom:.4rem;border-bottom:.25rem solid var(--cor)}
+  .filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+  .filtros button{min-height:2.75rem;min-width:2.75rem;padding:0 1rem;font:inherit;color:inherit;background:var(--cartao);border:1px solid var(--controle);border-radius:2rem;cursor:pointer}
+  .filtros button[aria-pressed="true"]{background:var(--cor);border-color:var(--cor);color:var(--sobre);font-weight:700}
+  .materiais{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,26rem),1fr))}
+  .materiais li{display:flex;flex-direction:column;background:var(--cartao);border:1px solid var(--borda);border-radius:.75rem;padding:1rem}
+  h3{font-size:1.125rem;line-height:1.35;margin:0 0 .35rem}
+  .info{margin:0 0 .85rem;color:var(--suave);font-size:.9375rem}
+  .selo{display:inline-block;padding:0 .5rem;margin-right:.35rem;border:1px solid var(--cor);color:var(--cor);border-radius:.35rem;font-weight:700}
+  .onde{display:none}
+  .buscando .onde{display:inline}
+  .acoes{display:flex;gap:.5rem;margin:auto 0 0}
+  .acoes a{flex:1;display:flex;align-items:center;justify-content:center;min-height:2.75rem;border-radius:.6rem;border:2px solid var(--cor);font-weight:700;text-decoration:none}
+  .abrir{background:var(--cor);color:var(--sobre)}
+  .baixar{color:var(--cor)}
+  .buscando .voltar,.buscando h2,.buscando .filtros{display:none}
+  .buscando .disciplina .materiais{margin-bottom:.75rem}
+  #status{margin:1rem 0 .5rem;font-weight:600}
+  #status:empty{display:none}
+  .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  h2.faixa{border:0;margin:1.5rem 0 0;padding:0;font-size:1.125rem}
+  h2.faixa+.cartoes{margin-top:.5rem}
+  .cartao.destaque{border:2px solid var(--cor);border-left-width:.6rem;min-height:7rem}
+  .zip{margin-bottom:1rem}
+  .zip a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.25rem;border-radius:.6rem;background:var(--cor);color:var(--sobre);font-weight:700;text-decoration:none}
+  .zip p{margin:.4rem 0 0;color:var(--suave);font-size:.9375rem}
+  .modulo{background:var(--cartao);border:1px solid var(--borda);border-radius:.75rem;margin-bottom:.75rem;padding:0 1rem}
+  .modulo summary{min-height:3rem;padding:.75rem 0;cursor:pointer;font-weight:700}
+  .modulo summary span{color:var(--suave);font-weight:400;white-space:nowrap}
+  .acoes.slides{margin:0 0 .75rem}
+  .aulas li{border-top:1px solid var(--borda);padding:.85rem 0}
+  .aulas .acoes{flex-wrap:wrap}
+  .aulas .acoes a{flex:1 1 9rem;text-align:center;padding:0 .5rem}
+  .buscando .zip,.buscando .slides{display:none}
+  .buscando .modulo summary{pointer-events:none}
+  footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--borda);font-size:.875rem;color:var(--suave)}
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header>
+    <h1><a href="#/">Materiais de aula</a></h1>
+    <p class="orientacao">Escolha a disciplina ou busque pelo assunto. Depois toque em Abrir.</p>
+    <label for="busca">Buscar em todas as disciplinas</label>
+    <input id="busca" type="search" autocomplete="off" enterkeyhint="search" placeholder="Ex.: SQL, relacionamentos">
+  </header>
+  <main>
+    <p id="status" role="status"></p>
+    <nav aria-label="Disciplinas" id="inicio">
+    <h2 class="faixa">Aulas do semestre</h2><ul class="cartoes">
+      <li><a class="cartao destaque" href="#/programacao-web-js" style="--claro:#6b4d00;--escuro:#ffd666">
+        <span class="cartao-nome">Programação Web com JavaScript</span>
+        <span class="cartao-total">80 aulas</span>
+      </a></li>
+      <li><a class="cartao destaque" href="#/laboratorio-de-software" style="--claro:#0a6b74;--escuro:#5ed1dc">
+        <span class="cartao-nome">Laboratório de Software</span>
+        <span class="cartao-total">60 aulas</span>
+      </a></li>
+      <li><a class="cartao destaque" href="#/gestao-de-startups" style="--claro:#9d2a63;--escuro:#ff9cc8">
+        <span class="cartao-nome">Gestão de Startups</span>
+        <span class="cartao-total">20 aulas</span>
+      </a></li>
+    </ul>
+    <h2 class="faixa">Materiais de apoio</h2>
+    <ul class="cartoes">
+      <li><a class="cartao" href="#/banco-de-dados" style="--claro:#0b5cad;--escuro:#7ab8ff">
+        <span class="cartao-nome">Banco de Dados</span>
+        <span class="cartao-total">8 materiais</span>
+      </a></li>
+      <li><a class="cartao" href="#/gerenciador-de-conteudo" style="--claro:#7a3db8;--escuro:#cda6ff">
+        <span class="cartao-nome">Gerenciador de Conteúdo</span>
+        <span class="cartao-total">5 materiais</span>
+      </a></li>
+      <li><a class="cartao" href="#/logica-de-programacao" style="--claro:#0f7048;--escuro:#5fd3a0">
+        <span class="cartao-nome">Lógica de Programação</span>
+        <span class="cartao-total">12 materiais</span>
+      </a></li>
+      <li><a class="cartao" href="#/redes-de-computadores" style="--claro:#a3470a;--escuro:#ffab6b">
+        <span class="cartao-nome">Redes de Computadores</span>
+        <span class="cartao-total">13 materiais</span>
+      </a></li>
+    </ul></nav>
+
+    <section class="disciplina semestre" id="d-programacao-web-js" data-id="programacao-web-js" style="--claro:#6b4d00;--escuro:#ffd666">
+      <a class="voltar" href="#/">&#8592; Disciplinas</a>
+      <h2 tabindex="-1">Programação Web com JavaScript</h2>
+      <div class="zip"><a class="abrir" href="https://github.com/euericsoncosta/Disciplinas/archive/refs/heads/main.zip">Baixar todas as aulas (.zip)<span class="so-leitor"> Programação Web com JavaScript</span></a>
+        <p>Extraia o .zip (no computador: botão direito, “Extrair tudo”) e abra a pasta <strong>programacao-web-js</strong>. O arquivo traz o repositório inteiro.</p></div>
+      <details class="modulo" open>
+        <summary>Módulo 1 · Introdução e primeiro script <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/slides/index.html">Slides<span class="so-leitor"> Módulo 1 · Introdução e primeiro script</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 01 · Introdução ao JavaScript Módulo 1 · Introdução e primeiro script Programação Web com JavaScript">
+            <h3>Aula 01 · Introdução ao JavaScript</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 1 · Introdução e primeiro script</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-01-introducao/README.md">Roteiro<span class="so-leitor"> Aula 01 · Introdução ao JavaScript</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/aula-01-introducao/index.html">Ver página<span class="so-leitor"> Aula 01 · Introdução ao JavaScript</span></a></p>
+          </li>
+          <li data-busca="Aula 02 · Criando um projeto, script interno e externo, hello world Módulo 1 · Introdução e primeiro script Programação Web com JavaScript">
+            <h3>Aula 02 · Criando um projeto, script interno e externo, hello world</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 1 · Introdução e primeiro script</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-02-primeiro-script/README.md">Roteiro<span class="so-leitor"> Aula 02 · Criando um projeto, script interno e externo, hello world</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/aula-02-primeiro-script/index.html">Ver página<span class="so-leitor"> Aula 02 · Criando um projeto, script interno e externo, hello world</span></a></p>
+          </li>
+          <li data-busca="Aula 03 · Atividade: primeiro script Módulo 1 · Introdução e primeiro script Programação Web com JavaScript">
+            <h3>Aula 03 · Atividade: primeiro script</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 1 · Introdução e primeiro script</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-03-atividade/README.md">Roteiro<span class="so-leitor"> Aula 03 · Atividade: primeiro script</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/aula-03-atividade/index.html">Ver página<span class="so-leitor"> Aula 03 · Atividade: primeiro script</span></a></p>
+          </li>
+          <li data-busca="Aula 04 · Correção da atividade Módulo 1 · Introdução e primeiro script Programação Web com JavaScript">
+            <h3>Aula 04 · Correção da atividade</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 1 · Introdução e primeiro script</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-04-correcao/README.md">Roteiro<span class="so-leitor"> Aula 04 · Correção da atividade</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 2 · Variáveis e tipos primitivos <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/slides/index.html">Slides<span class="so-leitor"> Módulo 2 · Variáveis e tipos primitivos</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 05 · Conceito de variáveis, variáveis dinâmicas, let e const Módulo 2 · Variáveis e tipos primitivos Programação Web com JavaScript">
+            <h3>Aula 05 · Conceito de variáveis, variáveis dinâmicas, let e const</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 2 · Variáveis e tipos primitivos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-05-variaveis/README.md">Roteiro<span class="so-leitor"> Aula 05 · Conceito de variáveis, variáveis dinâmicas, let e const</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/aula-05-variaveis/index.html">Ver página<span class="so-leitor"> Aula 05 · Conceito de variáveis, variáveis dinâmicas, let e const</span></a></p>
+          </li>
+          <li data-busca="Aula 06 · Tipos primitivos, concatenação e interpolação Módulo 2 · Variáveis e tipos primitivos Programação Web com JavaScript">
+            <h3>Aula 06 · Tipos primitivos, concatenação e interpolação</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 2 · Variáveis e tipos primitivos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-06-tipos-primitivos/README.md">Roteiro<span class="so-leitor"> Aula 06 · Tipos primitivos, concatenação e interpolação</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/aula-06-tipos-primitivos/index.html">Ver página<span class="so-leitor"> Aula 06 · Tipos primitivos, concatenação e interpolação</span></a></p>
+          </li>
+          <li data-busca="Aula 07 · Atividade: variáveis e tipos Módulo 2 · Variáveis e tipos primitivos Programação Web com JavaScript">
+            <h3>Aula 07 · Atividade: variáveis e tipos</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 2 · Variáveis e tipos primitivos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-07-atividade/README.md">Roteiro<span class="so-leitor"> Aula 07 · Atividade: variáveis e tipos</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/aula-07-atividade/index.html">Ver página<span class="so-leitor"> Aula 07 · Atividade: variáveis e tipos</span></a></p>
+          </li>
+          <li data-busca="Aula 08 · Correção da atividade Módulo 2 · Variáveis e tipos primitivos Programação Web com JavaScript">
+            <h3>Aula 08 · Correção da atividade</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 2 · Variáveis e tipos primitivos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-08-correcao/README.md">Roteiro<span class="so-leitor"> Aula 08 · Correção da atividade</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 3 · Operadores matemáticos e saída no HTML <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/slides/index.html">Slides<span class="so-leitor"> Módulo 3 · Operadores matemáticos e saída no HTML</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 09 · Operadores matemáticos Módulo 3 · Operadores matemáticos e saída no HTML Programação Web com JavaScript">
+            <h3>Aula 09 · Operadores matemáticos</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 3 · Operadores matemáticos e saída no HTML</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-09-operadores-matematicos/README.md">Roteiro<span class="so-leitor"> Aula 09 · Operadores matemáticos</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-09-operadores-matematicos/index.html">Ver página<span class="so-leitor"> Aula 09 · Operadores matemáticos</span></a></p>
+          </li>
+          <li data-busca="Aula 10 · Precedência, cálculo de IMC e imprimir dados no HTML Módulo 3 · Operadores matemáticos e saída no HTML Programação Web com JavaScript">
+            <h3>Aula 10 · Precedência, cálculo de IMC e imprimir dados no HTML</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 3 · Operadores matemáticos e saída no HTML</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-10-precedencia-e-imc/README.md">Roteiro<span class="so-leitor"> Aula 10 · Precedência, cálculo de IMC e imprimir dados no HTML</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-10-precedencia-e-imc/index.html">Ver página<span class="so-leitor"> Aula 10 · Precedência, cálculo de IMC e imprimir dados no HTML</span></a></p>
+          </li>
+          <li data-busca="Aula 11 · Atividade: operadores e resultado na página Módulo 3 · Operadores matemáticos e saída no HTML Programação Web com JavaScript">
+            <h3>Aula 11 · Atividade: operadores e resultado na página</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 3 · Operadores matemáticos e saída no HTML</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-11-atividade/README.md">Roteiro<span class="so-leitor"> Aula 11 · Atividade: operadores e resultado na página</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-11-atividade/index.html">Ver página<span class="so-leitor"> Aula 11 · Atividade: operadores e resultado na página</span></a></p>
+          </li>
+          <li data-busca="Aula 12 · Correção da atividade Módulo 3 · Operadores matemáticos e saída no HTML Programação Web com JavaScript">
+            <h3>Aula 12 · Correção da atividade</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 3 · Operadores matemáticos e saída no HTML</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-12-correcao/README.md">Roteiro<span class="so-leitor"> Aula 12 · Correção da atividade</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 4 · Comparação, lógicos e ternário <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/slides/index.html">Slides<span class="so-leitor"> Módulo 4 · Comparação, lógicos e ternário</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 13 · Operadores de comparação Módulo 4 · Comparação, lógicos e ternário Programação Web com JavaScript">
+            <h3>Aula 13 · Operadores de comparação</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 4 · Comparação, lógicos e ternário</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-13-operadores-de-comparacao/README.md">Roteiro<span class="so-leitor"> Aula 13 · Operadores de comparação</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-13-operadores-de-comparacao/index.html">Ver página<span class="so-leitor"> Aula 13 · Operadores de comparação</span></a></p>
+          </li>
+          <li data-busca="Aula 14 · Operadores lógicos e tabela verdade Módulo 4 · Comparação, lógicos e ternário Programação Web com JavaScript">
+            <h3>Aula 14 · Operadores lógicos e tabela verdade</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 4 · Comparação, lógicos e ternário</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-14-operadores-logicos/README.md">Roteiro<span class="so-leitor"> Aula 14 · Operadores lógicos e tabela verdade</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-14-operadores-logicos/index.html">Ver página<span class="so-leitor"> Aula 14 · Operadores lógicos e tabela verdade</span></a></p>
+          </li>
+          <li data-busca="Aula 15 · Operador ternário Módulo 4 · Comparação, lógicos e ternário Programação Web com JavaScript">
+            <h3>Aula 15 · Operador ternário</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 4 · Comparação, lógicos e ternário</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-15-ternario/README.md">Roteiro<span class="so-leitor"> Aula 15 · Operador ternário</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-15-ternario/index.html">Ver página<span class="so-leitor"> Aula 15 · Operador ternário</span></a></p>
+          </li>
+          <li data-busca="Aula 16 · Atividade e correção: comparação, lógicos e ternário Módulo 4 · Comparação, lógicos e ternário Programação Web com JavaScript">
+            <h3>Aula 16 · Atividade e correção: comparação, lógicos e ternário</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 4 · Comparação, lógicos e ternário</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-16-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 16 · Atividade e correção: comparação, lógicos e ternário</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-16-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 16 · Atividade e correção: comparação, lógicos e ternário</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 5 · Condicionais <span>8 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/slides/index.html">Slides<span class="so-leitor"> Módulo 5 · Condicionais</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 17 · Condição if: algoritmo de votos Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 17 · Condição if: algoritmo de votos</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-17-if-algoritmo-de-votos/README.md">Roteiro<span class="so-leitor"> Aula 17 · Condição if: algoritmo de votos</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-17-if-algoritmo-de-votos/index.html">Ver página<span class="so-leitor"> Aula 17 · Condição if: algoritmo de votos</span></a></p>
+          </li>
+          <li data-busca="Aula 18 · Atividade e correção: if Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 18 · Atividade e correção: if</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-18-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 18 · Atividade e correção: if</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-18-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 18 · Atividade e correção: if</span></a></p>
+          </li>
+          <li data-busca="Aula 19 · if e else: melhorando o algoritmo de votos Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 19 · if e else: melhorando o algoritmo de votos</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-19-if-e-else/README.md">Roteiro<span class="so-leitor"> Aula 19 · if e else: melhorando o algoritmo de votos</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-19-if-e-else/index.html">Ver página<span class="so-leitor"> Aula 19 · if e else: melhorando o algoritmo de votos</span></a></p>
+          </li>
+          <li data-busca="Aula 20 · Atividade e correção: if e else Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 20 · Atividade e correção: if e else</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-20-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 20 · Atividade e correção: if e else</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-20-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 20 · Atividade e correção: if e else</span></a></p>
+          </li>
+          <li data-busca="Aula 21 · if, else if e else: dias da semana Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 21 · if, else if e else: dias da semana</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-21-else-if-dias-semana/README.md">Roteiro<span class="so-leitor"> Aula 21 · if, else if e else: dias da semana</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-21-else-if-dias-semana/index.html">Ver página<span class="so-leitor"> Aula 21 · if, else if e else: dias da semana</span></a></p>
+          </li>
+          <li data-busca="Aula 22 · Atividade e correção: else if Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 22 · Atividade e correção: else if</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-22-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 22 · Atividade e correção: else if</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-22-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 22 · Atividade e correção: else if</span></a></p>
+          </li>
+          <li data-busca="Aula 23 · switch: dias da semana Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 23 · switch: dias da semana</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-23-switch-dias-semana/README.md">Roteiro<span class="so-leitor"> Aula 23 · switch: dias da semana</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-23-switch-dias-semana/index.html">Ver página<span class="so-leitor"> Aula 23 · switch: dias da semana</span></a></p>
+          </li>
+          <li data-busca="Aula 24 · Atividade e correção: switch Módulo 5 · Condicionais Programação Web com JavaScript">
+            <h3>Aula 24 · Atividade e correção: switch</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 5 · Condicionais</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-24-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 24 · Atividade e correção: switch</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-24-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 24 · Atividade e correção: switch</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 6 · Repetição <span>8 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/slides/index.html">Slides<span class="so-leitor"> Módulo 6 · Repetição</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 25 · while: criando um contador Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 25 · while: criando um contador</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-25-while-contador/README.md">Roteiro<span class="so-leitor"> Aula 25 · while: criando um contador</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-25-while-contador/index.html">Ver página<span class="so-leitor"> Aula 25 · while: criando um contador</span></a></p>
+          </li>
+          <li data-busca="Aula 26 · Atividade e correção: while Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 26 · Atividade e correção: while</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-26-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 26 · Atividade e correção: while</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-26-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 26 · Atividade e correção: while</span></a></p>
+          </li>
+          <li data-busca="Aula 27 · for: criando um contador Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 27 · for: criando um contador</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-27-for-contador/README.md">Roteiro<span class="so-leitor"> Aula 27 · for: criando um contador</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-27-for-contador/index.html">Ver página<span class="so-leitor"> Aula 27 · for: criando um contador</span></a></p>
+          </li>
+          <li data-busca="Aula 28 · Atividade e correção: for Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 28 · Atividade e correção: for</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-28-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 28 · Atividade e correção: for</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-28-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 28 · Atividade e correção: for</span></a></p>
+          </li>
+          <li data-busca="Aula 29 · Atividade em dupla ou trio: simulador de parcelamento Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 29 · Atividade em dupla ou trio: simulador de parcelamento</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-29-atividade-em-grupo/README.md">Roteiro<span class="so-leitor"> Aula 29 · Atividade em dupla ou trio: simulador de parcelamento</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-29-atividade-em-grupo/index.html">Ver página<span class="so-leitor"> Aula 29 · Atividade em dupla ou trio: simulador de parcelamento</span></a></p>
+          </li>
+          <li data-busca="Aula 30 · Correção da atividade em grupo Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 30 · Correção da atividade em grupo</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-30-correcao/README.md">Roteiro<span class="so-leitor"> Aula 30 · Correção da atividade em grupo</span></a></p>
+          </li>
+          <li data-busca="Aula 31 · Atividade em dupla ou trio: boletim e plano de recuperação Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 31 · Atividade em dupla ou trio: boletim e plano de recuperação</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-31-atividade-em-grupo/README.md">Roteiro<span class="so-leitor"> Aula 31 · Atividade em dupla ou trio: boletim e plano de recuperação</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-31-atividade-em-grupo/index.html">Ver página<span class="so-leitor"> Aula 31 · Atividade em dupla ou trio: boletim e plano de recuperação</span></a></p>
+          </li>
+          <li data-busca="Aula 32 · Correção da atividade em grupo Módulo 6 · Repetição Programação Web com JavaScript">
+            <h3>Aula 32 · Correção da atividade em grupo</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 6 · Repetição</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-32-correcao/README.md">Roteiro<span class="so-leitor"> Aula 32 · Correção da atividade em grupo</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 7 · Funções <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/slides/index.html">Slides<span class="so-leitor"> Módulo 7 · Funções</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 33 · Funções: o que são e por que usar Módulo 7 · Funções Programação Web com JavaScript">
+            <h3>Aula 33 · Funções: o que são e por que usar</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 7 · Funções</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-33-funcoes-declaracao/README.md">Roteiro<span class="so-leitor"> Aula 33 · Funções: o que são e por que usar</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/aula-33-funcoes-declaracao/index.html">Ver página<span class="so-leitor"> Aula 33 · Funções: o que são e por que usar</span></a></p>
+          </li>
+          <li data-busca="Aula 34 · Funções sem parâmetros e com parâmetros Módulo 7 · Funções Programação Web com JavaScript">
+            <h3>Aula 34 · Funções sem parâmetros e com parâmetros</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 7 · Funções</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-34-funcoes-com-parametros/README.md">Roteiro<span class="so-leitor"> Aula 34 · Funções sem parâmetros e com parâmetros</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/aula-34-funcoes-com-parametros/index.html">Ver página<span class="so-leitor"> Aula 34 · Funções sem parâmetros e com parâmetros</span></a></p>
+          </li>
+          <li data-busca="Aula 35 · Atividade: funções Módulo 7 · Funções Programação Web com JavaScript">
+            <h3>Aula 35 · Atividade: funções</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 7 · Funções</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-35-atividade/README.md">Roteiro<span class="so-leitor"> Aula 35 · Atividade: funções</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/aula-35-atividade/index.html">Ver página<span class="so-leitor"> Aula 35 · Atividade: funções</span></a></p>
+          </li>
+          <li data-busca="Aula 36 · Correção da atividade de funções Módulo 7 · Funções Programação Web com JavaScript">
+            <h3>Aula 36 · Correção da atividade de funções</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 7 · Funções</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-36-correcao/README.md">Roteiro<span class="so-leitor"> Aula 36 · Correção da atividade de funções</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 8 · Formulários <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/slides/index.html">Slides<span class="so-leitor"> Módulo 8 · Formulários</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 37 · Formulário: form, fieldset, legend, label e input text Módulo 8 · Formulários Programação Web com JavaScript">
+            <h3>Aula 37 · Formulário: form, fieldset, legend, label e input text</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 8 · Formulários</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-37-form-e-input-text/README.md">Roteiro<span class="so-leitor"> Aula 37 · Formulário: form, fieldset, legend, label e input text</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-37-form-e-input-text/index.html">Ver página<span class="so-leitor"> Aula 37 · Formulário: form, fieldset, legend, label e input text</span></a></p>
+          </li>
+          <li data-busca="Aula 38 · Formulário: email, password e number Módulo 8 · Formulários Programação Web com JavaScript">
+            <h3>Aula 38 · Formulário: email, password e number</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 8 · Formulários</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-38-email-password-number/README.md">Roteiro<span class="so-leitor"> Aula 38 · Formulário: email, password e number</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-38-email-password-number/index.html">Ver página<span class="so-leitor"> Aula 38 · Formulário: email, password e number</span></a></p>
+          </li>
+          <li data-busca="Aula 39 · Formulário: radio, data e hora, file e textarea Módulo 8 · Formulários Programação Web com JavaScript">
+            <h3>Aula 39 · Formulário: radio, data e hora, file e textarea</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 8 · Formulários</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-39-radio-data-file-textarea/README.md">Roteiro<span class="so-leitor"> Aula 39 · Formulário: radio, data e hora, file e textarea</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-39-radio-data-file-textarea/index.html">Ver página<span class="so-leitor"> Aula 39 · Formulário: radio, data e hora, file e textarea</span></a></p>
+          </li>
+          <li data-busca="Aula 40 · Atividade e correção: formulários Módulo 8 · Formulários Programação Web com JavaScript">
+            <h3>Aula 40 · Atividade e correção: formulários</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 8 · Formulários</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-40-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 40 · Atividade e correção: formulários</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-40-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 40 · Atividade e correção: formulários</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 9 · Git e GitHub <span>8 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-09-git-e-github/slides/index.html">Slides<span class="so-leitor"> Módulo 9 · Git e GitHub</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 41 · Sistemas de versionamento, GitHub e terminal Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 41 · Sistemas de versionamento, GitHub e terminal</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-41-versionamento-github-terminal/README.md">Roteiro<span class="so-leitor"> Aula 41 · Sistemas de versionamento, GitHub e terminal</span></a></p>
+          </li>
+          <li data-busca="Aula 42 · Criando uma conta no GitHub Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 42 · Criando uma conta no GitHub</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-42-conta-no-github/README.md">Roteiro<span class="so-leitor"> Aula 42 · Criando uma conta no GitHub</span></a></p>
+          </li>
+          <li data-busca="Aula 43 · Conferindo o Git e criando um projeto no GitHub Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 43 · Conferindo o Git e criando um projeto no GitHub</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-43-git-instalacao-e-projeto/README.md">Roteiro<span class="so-leitor"> Aula 43 · Conferindo o Git e criando um projeto no GitHub</span></a></p>
+          </li>
+          <li data-busca="Aula 44 · Git no VS Code Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 44 · Git no VS Code</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-44-git-no-vscode/README.md">Roteiro<span class="so-leitor"> Aula 44 · Git no VS Code</span></a></p>
+          </li>
+          <li data-busca="Aula 45 · git init, git status e git add Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 45 · git init, git status e git add</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-45-init-status-add/README.md">Roteiro<span class="so-leitor"> Aula 45 · git init, git status e git add</span></a></p>
+          </li>
+          <li data-busca="Aula 46 · git commit, git remote e git push Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 46 · git commit, git remote e git push</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-46-commit-remote-push/README.md">Roteiro<span class="so-leitor"> Aula 46 · git commit, git remote e git push</span></a></p>
+          </li>
+          <li data-busca="Aula 47 · Atividade: minha atividade no GitHub Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 47 · Atividade: minha atividade no GitHub</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-47-atividade/README.md">Roteiro<span class="so-leitor"> Aula 47 · Atividade: minha atividade no GitHub</span></a></p>
+          </li>
+          <li data-busca="Aula 48 · Correção da atividade de Git e GitHub Módulo 9 · Git e GitHub Programação Web com JavaScript">
+            <h3>Aula 48 · Correção da atividade de Git e GitHub</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 9 · Git e GitHub</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-48-correcao/README.md">Roteiro<span class="so-leitor"> Aula 48 · Correção da atividade de Git e GitHub</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 10 · Vetores <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/slides/index.html">Slides<span class="so-leitor"> Módulo 10 · Vetores</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 49 · Vetores: elementos e índices Módulo 10 · Vetores Programação Web com JavaScript">
+            <h3>Aula 49 · Vetores: elementos e índices</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 10 · Vetores</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-49-vetores-elementos-indices/README.md">Roteiro<span class="so-leitor"> Aula 49 · Vetores: elementos e índices</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-49-vetores-elementos-indices/index.html">Ver página<span class="so-leitor"> Aula 49 · Vetores: elementos e índices</span></a></p>
+          </li>
+          <li data-busca="Aula 50 · Vetor com 3 nomes: imprimir um e imprimir todos Módulo 10 · Vetores Programação Web com JavaScript">
+            <h3>Aula 50 · Vetor com 3 nomes: imprimir um e imprimir todos</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 10 · Vetores</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-50-vetor-imprimir-todos/README.md">Roteiro<span class="so-leitor"> Aula 50 · Vetor com 3 nomes: imprimir um e imprimir todos</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-50-vetor-imprimir-todos/index.html">Ver página<span class="so-leitor"> Aula 50 · Vetor com 3 nomes: imprimir um e imprimir todos</span></a></p>
+          </li>
+          <li data-busca="Aula 51 · Vetores: concatenar, mudar e remover Módulo 10 · Vetores Programação Web com JavaScript">
+            <h3>Aula 51 · Vetores: concatenar, mudar e remover</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 10 · Vetores</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-51-concatenar-mudar-remover/README.md">Roteiro<span class="so-leitor"> Aula 51 · Vetores: concatenar, mudar e remover</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-51-concatenar-mudar-remover/index.html">Ver página<span class="so-leitor"> Aula 51 · Vetores: concatenar, mudar e remover</span></a></p>
+          </li>
+          <li data-busca="Aula 52 · Atividade e correção: vetores Módulo 10 · Vetores Programação Web com JavaScript">
+            <h3>Aula 52 · Atividade e correção: vetores</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 10 · Vetores</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-52-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 52 · Atividade e correção: vetores</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-52-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 52 · Atividade e correção: vetores</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 11 · Objetos <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/slides/index.html">Slides<span class="so-leitor"> Módulo 11 · Objetos</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 53 · Objetos: atributos e valores Módulo 11 · Objetos Programação Web com JavaScript">
+            <h3>Aula 53 · Objetos: atributos e valores</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 11 · Objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-53-objetos-atributos-valores/README.md">Roteiro<span class="so-leitor"> Aula 53 · Objetos: atributos e valores</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-53-objetos-atributos-valores/index.html">Ver página<span class="so-leitor"> Aula 53 · Objetos: atributos e valores</span></a></p>
+          </li>
+          <li data-busca="Aula 54 · Objeto com nome e idade: imprimir o objeto e um atributo Módulo 11 · Objetos Programação Web com JavaScript">
+            <h3>Aula 54 · Objeto com nome e idade: imprimir o objeto e um atributo</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 11 · Objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-54-objeto-nome-idade/README.md">Roteiro<span class="so-leitor"> Aula 54 · Objeto com nome e idade: imprimir o objeto e um atributo</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-54-objeto-nome-idade/index.html">Ver página<span class="so-leitor"> Aula 54 · Objeto com nome e idade: imprimir o objeto e um atributo</span></a></p>
+          </li>
+          <li data-busca="Aula 55 · Objetos: concatenar, mudar atributo e tira-dúvidas Módulo 11 · Objetos Programação Web com JavaScript">
+            <h3>Aula 55 · Objetos: concatenar, mudar atributo e tira-dúvidas</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 11 · Objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-55-objeto-concatenar-alterar/README.md">Roteiro<span class="so-leitor"> Aula 55 · Objetos: concatenar, mudar atributo e tira-dúvidas</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-55-objeto-concatenar-alterar/index.html">Ver página<span class="so-leitor"> Aula 55 · Objetos: concatenar, mudar atributo e tira-dúvidas</span></a></p>
+          </li>
+          <li data-busca="Aula 56 · Atividade e correção: objetos Módulo 11 · Objetos Programação Web com JavaScript">
+            <h3>Aula 56 · Atividade e correção: objetos</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 11 · Objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-56-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 56 · Atividade e correção: objetos</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-56-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 56 · Atividade e correção: objetos</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 12 · Percorrendo vetores e objetos <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/slides/index.html">Slides<span class="so-leitor"> Módulo 12 · Percorrendo vetores e objetos</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 57 · for of: percorrendo um vetor Módulo 12 · Percorrendo vetores e objetos Programação Web com JavaScript">
+            <h3>Aula 57 · for of: percorrendo um vetor</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 12 · Percorrendo vetores e objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-57-for-of-vetor/README.md">Roteiro<span class="so-leitor"> Aula 57 · for of: percorrendo um vetor</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-57-for-of-vetor/index.html">Ver página<span class="so-leitor"> Aula 57 · for of: percorrendo um vetor</span></a></p>
+          </li>
+          <li data-busca="Aula 58 · for in: percorrendo um objeto Módulo 12 · Percorrendo vetores e objetos Programação Web com JavaScript">
+            <h3>Aula 58 · for in: percorrendo um objeto</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 12 · Percorrendo vetores e objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-58-for-in-objeto/README.md">Roteiro<span class="so-leitor"> Aula 58 · for in: percorrendo um objeto</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-58-for-in-objeto/index.html">Ver página<span class="so-leitor"> Aula 58 · for in: percorrendo um objeto</span></a></p>
+          </li>
+          <li data-busca="Aula 59 · Objetos dentro de um vetor Módulo 12 · Percorrendo vetores e objetos Programação Web com JavaScript">
+            <h3>Aula 59 · Objetos dentro de um vetor</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 12 · Percorrendo vetores e objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-59-vetor-de-objetos/README.md">Roteiro<span class="so-leitor"> Aula 59 · Objetos dentro de um vetor</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-59-vetor-de-objetos/index.html">Ver página<span class="so-leitor"> Aula 59 · Objetos dentro de um vetor</span></a></p>
+          </li>
+          <li data-busca="Aula 60 · Atividade e correção: inventário do laboratório Módulo 12 · Percorrendo vetores e objetos Programação Web com JavaScript">
+            <h3>Aula 60 · Atividade e correção: inventário do laboratório</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 12 · Percorrendo vetores e objetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-60-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 60 · Atividade e correção: inventário do laboratório</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-60-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 60 · Atividade e correção: inventário do laboratório</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 13 · Eventos <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/slides/index.html">Slides<span class="so-leitor"> Módulo 13 · Eventos</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 61 · Eventos: o que são e os mais comuns Módulo 13 · Eventos Programação Web com JavaScript">
+            <h3>Aula 61 · Eventos: o que são e os mais comuns</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 13 · Eventos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-61-o-que-e-evento/README.md">Roteiro<span class="so-leitor"> Aula 61 · Eventos: o que são e os mais comuns</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-61-o-que-e-evento/index.html">Ver página<span class="so-leitor"> Aula 61 · Eventos: o que são e os mais comuns</span></a></p>
+          </li>
+          <li data-busca="Aula 62 · alert: texto, variável, concatenação e interpolação Módulo 13 · Eventos Programação Web com JavaScript">
+            <h3>Aula 62 · alert: texto, variável, concatenação e interpolação</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 13 · Eventos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-62-alert-e-concatenacao/README.md">Roteiro<span class="so-leitor"> Aula 62 · alert: texto, variável, concatenação e interpolação</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-62-alert-e-concatenacao/index.html">Ver página<span class="so-leitor"> Aula 62 · alert: texto, variável, concatenação e interpolação</span></a></p>
+          </li>
+          <li data-busca="Aula 63 · Botão com onclick chamando o alert Módulo 13 · Eventos Programação Web com JavaScript">
+            <h3>Aula 63 · Botão com onclick chamando o alert</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 13 · Eventos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-63-botao-onclick-alert/README.md">Roteiro<span class="so-leitor"> Aula 63 · Botão com onclick chamando o alert</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-63-botao-onclick-alert/index.html">Ver página<span class="so-leitor"> Aula 63 · Botão com onclick chamando o alert</span></a></p>
+          </li>
+          <li data-busca="Aula 64 · Atividade e correção: eventos e alert Módulo 13 · Eventos Programação Web com JavaScript">
+            <h3>Aula 64 · Atividade e correção: eventos e alert</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 13 · Eventos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-64-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 64 · Atividade e correção: eventos e alert</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-64-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 64 · Atividade e correção: eventos e alert</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 14 · DOM <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/slides/index.html">Slides<span class="so-leitor"> Módulo 14 · DOM</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 65 · O que é a DOM Módulo 14 · DOM Programação Web com JavaScript">
+            <h3>Aula 65 · O que é a DOM</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 14 · DOM</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-65-o-que-e-dom/README.md">Roteiro<span class="so-leitor"> Aula 65 · O que é a DOM</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-65-o-que-e-dom/index.html">Ver página<span class="so-leitor"> Aula 65 · O que é a DOM</span></a></p>
+          </li>
+          <li data-busca="Aula 66 · Selecionando um elemento com querySelector Módulo 14 · DOM Programação Web com JavaScript">
+            <h3>Aula 66 · Selecionando um elemento com querySelector</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 14 · DOM</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-66-selecionando-com-queryselector/README.md">Roteiro<span class="so-leitor"> Aula 66 · Selecionando um elemento com querySelector</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-66-selecionando-com-queryselector/index.html">Ver página<span class="so-leitor"> Aula 66 · Selecionando um elemento com querySelector</span></a></p>
+          </li>
+          <li data-busca="Aula 67 · Título por id, parágrafo por classe, console e alterações Módulo 14 · DOM Programação Web com JavaScript">
+            <h3>Aula 67 · Título por id, parágrafo por classe, console e alterações</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 14 · DOM</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-67-titulo-id-paragrafo-classe/README.md">Roteiro<span class="so-leitor"> Aula 67 · Título por id, parágrafo por classe, console e alterações</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-67-titulo-id-paragrafo-classe/index.html">Ver página<span class="so-leitor"> Aula 67 · Título por id, parágrafo por classe, console e alterações</span></a></p>
+          </li>
+          <li data-busca="Aula 68 · Atividade e correção: eventos e DOM Módulo 14 · DOM Programação Web com JavaScript">
+            <h3>Aula 68 · Atividade e correção: eventos e DOM</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 14 · DOM</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-68-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 68 · Atividade e correção: eventos e DOM</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-68-atividade-e-correcao/index.html">Ver página<span class="so-leitor"> Aula 68 · Atividade e correção: eventos e DOM</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 15 · Projeto: cadastro de alunos <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/slides/index.html">Slides<span class="so-leitor"> Módulo 15 · Projeto: cadastro de alunos</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 69 · Projeto de cadastro: apresentação e página Módulo 15 · Projeto: cadastro de alunos Programação Web com JavaScript">
+            <h3>Aula 69 · Projeto de cadastro: apresentação e página</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 15 · Projeto: cadastro de alunos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-69-explicando-o-projeto/README.md">Roteiro<span class="so-leitor"> Aula 69 · Projeto de cadastro: apresentação e página</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html">Ver página<span class="so-leitor"> Aula 69 · Projeto de cadastro: apresentação e página</span></a></p>
+          </li>
+          <li data-busca="Aula 70 · Projeto de cadastro: atividade, parte 1 Módulo 15 · Projeto: cadastro de alunos Programação Web com JavaScript">
+            <h3>Aula 70 · Projeto de cadastro: atividade, parte 1</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 15 · Projeto: cadastro de alunos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-70-atividade-parte-1/README.md">Roteiro<span class="so-leitor"> Aula 70 · Projeto de cadastro: atividade, parte 1</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html">Ver página<span class="so-leitor"> Aula 70 · Projeto de cadastro: atividade, parte 1</span></a></p>
+          </li>
+          <li data-busca="Aula 71 · Projeto de cadastro: atividade, parte 2 Módulo 15 · Projeto: cadastro de alunos Programação Web com JavaScript">
+            <h3>Aula 71 · Projeto de cadastro: atividade, parte 2</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 15 · Projeto: cadastro de alunos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-71-atividade-parte-2/README.md">Roteiro<span class="so-leitor"> Aula 71 · Projeto de cadastro: atividade, parte 2</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html">Ver página<span class="so-leitor"> Aula 71 · Projeto de cadastro: atividade, parte 2</span></a></p>
+          </li>
+          <li data-busca="Aula 72 · Projeto de cadastro: correção Módulo 15 · Projeto: cadastro de alunos Programação Web com JavaScript">
+            <h3>Aula 72 · Projeto de cadastro: correção</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 15 · Projeto: cadastro de alunos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-72-correcao/README.md">Roteiro<span class="so-leitor"> Aula 72 · Projeto de cadastro: correção</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html">Ver página<span class="so-leitor"> Aula 72 · Projeto de cadastro: correção</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 16 · Projeto Currículo <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/slides/index.html">Slides<span class="so-leitor"> Módulo 16 · Projeto Currículo</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 73 · Projeto Currículo: apresentação, obter o projeto e abrir no VS Code Módulo 16 · Projeto Currículo Programação Web com JavaScript">
+            <h3>Aula 73 · Projeto Currículo: apresentação, obter o projeto e abrir no VS Code</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 16 · Projeto Currículo</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-73-explicando-o-projeto/README.md">Roteiro<span class="so-leitor"> Aula 73 · Projeto Currículo: apresentação, obter o projeto e abrir no VS Code</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html">Ver página<span class="so-leitor"> Aula 73 · Projeto Currículo: apresentação, obter o projeto e abrir no VS Code</span></a></p>
+          </li>
+          <li data-busca="Aula 74 · Projeto Currículo: atividade, parte 1 Módulo 16 · Projeto Currículo Programação Web com JavaScript">
+            <h3>Aula 74 · Projeto Currículo: atividade, parte 1</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 16 · Projeto Currículo</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-74-atividade-parte-1/README.md">Roteiro<span class="so-leitor"> Aula 74 · Projeto Currículo: atividade, parte 1</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html">Ver página<span class="so-leitor"> Aula 74 · Projeto Currículo: atividade, parte 1</span></a></p>
+          </li>
+          <li data-busca="Aula 75 · Projeto Currículo: atividade, parte 2 Módulo 16 · Projeto Currículo Programação Web com JavaScript">
+            <h3>Aula 75 · Projeto Currículo: atividade, parte 2</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 16 · Projeto Currículo</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-75-atividade-parte-2/README.md">Roteiro<span class="so-leitor"> Aula 75 · Projeto Currículo: atividade, parte 2</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html">Ver página<span class="so-leitor"> Aula 75 · Projeto Currículo: atividade, parte 2</span></a></p>
+          </li>
+          <li data-busca="Aula 76 · Projeto Currículo: correção Módulo 16 · Projeto Currículo Programação Web com JavaScript">
+            <h3>Aula 76 · Projeto Currículo: correção</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 16 · Projeto Currículo</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-76-correcao/README.md">Roteiro<span class="so-leitor"> Aula 76 · Projeto Currículo: correção</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html">Ver página<span class="so-leitor"> Aula 76 · Projeto Currículo: correção</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 17 · Hospedagem e GitHub Pages <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-17-hospedagem-github-pages/slides/index.html">Slides<span class="so-leitor"> Módulo 17 · Hospedagem e GitHub Pages</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 77 · Servidor, hospedagem e GitHub Pages Módulo 17 · Hospedagem e GitHub Pages Programação Web com JavaScript">
+            <h3>Aula 77 · Servidor, hospedagem e GitHub Pages</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 17 · Hospedagem e GitHub Pages</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-77-servidor-hospedagem-pages/README.md">Roteiro<span class="so-leitor"> Aula 77 · Servidor, hospedagem e GitHub Pages</span></a></p>
+          </li>
+          <li data-busca="Aula 78 · Configurando o GitHub Pages: publicando o seu currículo Módulo 17 · Hospedagem e GitHub Pages Programação Web com JavaScript">
+            <h3>Aula 78 · Configurando o GitHub Pages: publicando o seu currículo</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 17 · Hospedagem e GitHub Pages</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-78-configurando-o-github-pages/README.md">Roteiro<span class="so-leitor"> Aula 78 · Configurando o GitHub Pages: publicando o seu currículo</span></a></p>
+          </li>
+          <li data-busca="Aula 79 · Tira-dúvidas: revisão guiada Módulo 17 · Hospedagem e GitHub Pages Programação Web com JavaScript">
+            <h3>Aula 79 · Tira-dúvidas: revisão guiada</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 17 · Hospedagem e GitHub Pages</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-79-tira-duvidas-revisao/README.md">Roteiro<span class="so-leitor"> Aula 79 · Tira-dúvidas: revisão guiada</span></a></p>
+          </li>
+          <li data-busca="Aula 80 · Tira-dúvidas: desafios opcionais Módulo 17 · Hospedagem e GitHub Pages Programação Web com JavaScript">
+            <h3>Aula 80 · Tira-dúvidas: desafios opcionais</h3>
+            <p class="info onde">Programação Web com JavaScript · Módulo 17 · Hospedagem e GitHub Pages</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-80-desafios-opcionais/README.md">Roteiro<span class="so-leitor"> Aula 80 · Tira-dúvidas: desafios opcionais</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-17-hospedagem-github-pages/aula-80-desafios-opcionais/index.html">Ver página<span class="so-leitor"> Aula 80 · Tira-dúvidas: desafios opcionais</span></a></p>
+          </li>
+        </ol>
+      </details>
+    </section>
+    <section class="disciplina semestre" id="d-laboratorio-de-software" data-id="laboratorio-de-software" style="--claro:#0a6b74;--escuro:#5ed1dc">
+      <a class="voltar" href="#/">&#8592; Disciplinas</a>
+      <h2 tabindex="-1">Laboratório de Software</h2>
+      <div class="zip"><a class="abrir" href="https://github.com/euericsoncosta/Disciplinas/archive/refs/heads/main.zip">Baixar todas as aulas (.zip)<span class="so-leitor"> Laboratório de Software</span></a>
+        <p>Extraia o .zip (no computador: botão direito, “Extrair tudo”) e abra a pasta <strong>laboratorio-de-software</strong>. O arquivo traz o repositório inteiro.</p></div>
+      <details class="modulo" open>
+        <summary>Módulo 1 · Planejamento de projetos <span>9 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-01-planejamento-de-projetos/slides/index.html">Slides<span class="so-leitor"> Módulo 1 · Planejamento de projetos</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 01 · Apresentação da disciplina e instalação Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 01 · Apresentação da disciplina e instalação</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-01-apresentacao-e-instalacao/README.md">Roteiro<span class="so-leitor"> Aula 01 · Apresentação da disciplina e instalação</span></a></p>
+          </li>
+          <li data-busca="Aula 02 · Metodologias de projeto Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 02 · Metodologias de projeto</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-02-metodologias-de-projeto/README.md">Roteiro<span class="so-leitor"> Aula 02 · Metodologias de projeto</span></a></p>
+          </li>
+          <li data-busca="Aula 03 · Gestão do tempo Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 03 · Gestão do tempo</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-03-gestao-do-tempo/README.md">Roteiro<span class="so-leitor"> Aula 03 · Gestão do tempo</span></a></p>
+          </li>
+          <li data-busca="Aula 04 · Trabalho em equipe Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 04 · Trabalho em equipe</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-04-trabalho-em-equipe/README.md">Roteiro<span class="so-leitor"> Aula 04 · Trabalho em equipe</span></a></p>
+          </li>
+          <li data-busca="Aula 05 · Plano de projeto Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 05 · Plano de projeto</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-05-plano-de-projeto/README.md">Roteiro<span class="so-leitor"> Aula 05 · Plano de projeto</span></a></p>
+          </li>
+          <li data-busca="Aula 06 · Fases do desenvolvimento Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 06 · Fases do desenvolvimento</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-06-fases-de-desenvolvimento/README.md">Roteiro<span class="so-leitor"> Aula 06 · Fases do desenvolvimento</span></a></p>
+          </li>
+          <li data-busca="Aula 07 · Painel de desenvolvimento Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 07 · Painel de desenvolvimento</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-07-painel-de-desenvolvimento/README.md">Roteiro<span class="so-leitor"> Aula 07 · Painel de desenvolvimento</span></a></p>
+          </li>
+          <li data-busca="Aula 08 · Atividade: plano de projeto Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 08 · Atividade: plano de projeto</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-08-atividade-plano-de-projeto/README.md">Roteiro<span class="so-leitor"> Aula 08 · Atividade: plano de projeto</span></a></p>
+          </li>
+          <li data-busca="Aula 09 · Atividade: painel, e correção Módulo 1 · Planejamento de projetos Laboratório de Software">
+            <h3>Aula 09 · Atividade: painel, e correção</h3>
+            <p class="info onde">Laboratório de Software · Módulo 1 · Planejamento de projetos</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-09-atividade-e-correcao/README.md">Roteiro<span class="so-leitor"> Aula 09 · Atividade: painel, e correção</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 2 · Análise do sistema e API <span>8 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-02-analise-do-sistema/slides/index.html">Slides<span class="so-leitor"> Módulo 2 · Análise do sistema e API</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 10 · Briefing da biblioteca Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 10 · Briefing da biblioteca</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-10-briefing-da-biblioteca/README.md">Roteiro<span class="so-leitor"> Aula 10 · Briefing da biblioteca</span></a></p>
+          </li>
+          <li data-busca="Aula 11 · Requisitos e casos de uso Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 11 · Requisitos e casos de uso</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-11-requisitos-casos-de-uso/README.md">Roteiro<span class="so-leitor"> Aula 11 · Requisitos e casos de uso</span></a></p>
+          </li>
+          <li data-busca="Aula 12 · Modelagem conceitual Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 12 · Modelagem conceitual</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-12-modelagem-conceitual/README.md">Roteiro<span class="so-leitor"> Aula 12 · Modelagem conceitual</span></a></p>
+          </li>
+          <li data-busca="Aula 13 · Modelagem lógica Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 13 · Modelagem lógica</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-13-modelagem-logica/README.md">Roteiro<span class="so-leitor"> Aula 13 · Modelagem lógica</span></a></p>
+          </li>
+          <li data-busca="Aula 14 · Dicionário de dados Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 14 · Dicionário de dados</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-14-dicionario-de-dados/README.md">Roteiro<span class="so-leitor"> Aula 14 · Dicionário de dados</span></a></p>
+          </li>
+          <li data-busca="Aula 15 · Banco e API rodando Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 15 · Banco e API rodando</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-15-banco-e-api-rodando/README.md">Roteiro<span class="so-leitor"> Aula 15 · Banco e API rodando</span></a></p>
+          </li>
+          <li data-busca="Aula 16 · Documentação e endpoints Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 16 · Documentação e endpoints</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-16-documentacao-e-endpoints/README.md">Roteiro<span class="so-leitor"> Aula 16 · Documentação e endpoints</span></a></p>
+          </li>
+          <li data-busca="Aula 17 · Login, token e atividade Módulo 2 · Análise do sistema e API Laboratório de Software">
+            <h3>Aula 17 · Login, token e atividade</h3>
+            <p class="info onde">Laboratório de Software · Módulo 2 · Análise do sistema e API</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-17-login-token-e-atividade/README.md">Roteiro<span class="so-leitor"> Aula 17 · Login, token e atividade</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 3 · JavaScript moderno <span>7 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-03-javascript-moderno/slides/index.html">Slides<span class="so-leitor"> Módulo 3 · JavaScript moderno</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 18 · Revisão: variáveis, condicionais e laços Módulo 3 · JavaScript moderno Laboratório de Software">
+            <h3>Aula 18 · Revisão: variáveis, condicionais e laços</h3>
+            <p class="info onde">Laboratório de Software · Módulo 3 · JavaScript moderno</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-18-revisao-variaveis-condicionais-lacos/README.md">Roteiro<span class="so-leitor"> Aula 18 · Revisão: variáveis, condicionais e laços</span></a></p>
+          </li>
+          <li data-busca="Aula 19 · Revisão: funções, vetores e objetos Módulo 3 · JavaScript moderno Laboratório de Software">
+            <h3>Aula 19 · Revisão: funções, vetores e objetos</h3>
+            <p class="info onde">Laboratório de Software · Módulo 3 · JavaScript moderno</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-19-revisao-funcoes-vetores-objetos/README.md">Roteiro<span class="so-leitor"> Aula 19 · Revisão: funções, vetores e objetos</span></a></p>
+          </li>
+          <li data-busca="Aula 20 · Arrow function Módulo 3 · JavaScript moderno Laboratório de Software">
+            <h3>Aula 20 · Arrow function</h3>
+            <p class="info onde">Laboratório de Software · Módulo 3 · JavaScript moderno</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-20-arrow-function/README.md">Roteiro<span class="so-leitor"> Aula 20 · Arrow function</span></a></p>
+          </li>
+          <li data-busca="Aula 21 · map e filter Módulo 3 · JavaScript moderno Laboratório de Software">
+            <h3>Aula 21 · map e filter</h3>
+            <p class="info onde">Laboratório de Software · Módulo 3 · JavaScript moderno</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-21-map-e-filter/README.md">Roteiro<span class="so-leitor"> Aula 21 · map e filter</span></a></p>
+          </li>
+          <li data-busca="Aula 22 · Desestruturação e spread Módulo 3 · JavaScript moderno Laboratório de Software">
+            <h3>Aula 22 · Desestruturação e spread</h3>
+            <p class="info onde">Laboratório de Software · Módulo 3 · JavaScript moderno</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-22-desestruturacao-e-spread/README.md">Roteiro<span class="so-leitor"> Aula 22 · Desestruturação e spread</span></a></p>
+          </li>
+          <li data-busca="Aula 23 · Módulos: import e export Módulo 3 · JavaScript moderno Laboratório de Software">
+            <h3>Aula 23 · Módulos: import e export</h3>
+            <p class="info onde">Laboratório de Software · Módulo 3 · JavaScript moderno</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-23-import-e-export/README.md">Roteiro<span class="so-leitor"> Aula 23 · Módulos: import e export</span></a></p>
+          </li>
+          <li data-busca="Aula 24 · fetch, async e await Módulo 3 · JavaScript moderno Laboratório de Software">
+            <h3>Aula 24 · fetch, async e await</h3>
+            <p class="info onde">Laboratório de Software · Módulo 3 · JavaScript moderno</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-24-fetch-async-await/README.md">Roteiro<span class="so-leitor"> Aula 24 · fetch, async e await</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 4 · Base do React <span>6 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-04-base-do-react/slides/index.html">Slides<span class="so-leitor"> Módulo 4 · Base do React</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 25 · Projeto com Vite, componente e JSX Módulo 4 · Base do React Laboratório de Software">
+            <h3>Aula 25 · Projeto com Vite, componente e JSX</h3>
+            <p class="info onde">Laboratório de Software · Módulo 4 · Base do React</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-25-projeto-com-vite/README.md">Roteiro<span class="so-leitor"> Aula 25 · Projeto com Vite, componente e JSX</span></a></p>
+          </li>
+          <li data-busca="Aula 26 · Props e listas: map e key Módulo 4 · Base do React Laboratório de Software">
+            <h3>Aula 26 · Props e listas: map e key</h3>
+            <p class="info onde">Laboratório de Software · Módulo 4 · Base do React</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-26-props-e-listas/README.md">Roteiro<span class="so-leitor"> Aula 26 · Props e listas: map e key</span></a></p>
+          </li>
+          <li data-busca="Aula 27 · Estado e eventos: useState Módulo 4 · Base do React Laboratório de Software">
+            <h3>Aula 27 · Estado e eventos: useState</h3>
+            <p class="info onde">Laboratório de Software · Módulo 4 · Base do React</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-27-estado-e-eventos/README.md">Roteiro<span class="so-leitor"> Aula 27 · Estado e eventos: useState</span></a></p>
+          </li>
+          <li data-busca="Aula 28 · Renderização condicional e formulário controlado Módulo 4 · Base do React Laboratório de Software">
+            <h3>Aula 28 · Renderização condicional e formulário controlado</h3>
+            <p class="info onde">Laboratório de Software · Módulo 4 · Base do React</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-28-condicoes-e-formulario/README.md">Roteiro<span class="so-leitor"> Aula 28 · Renderização condicional e formulário controlado</span></a></p>
+          </li>
+          <li data-busca="Aula 29 · useEffect: buscar dados da API Módulo 4 · Base do React Laboratório de Software">
+            <h3>Aula 29 · useEffect: buscar dados da API</h3>
+            <p class="info onde">Laboratório de Software · Módulo 4 · Base do React</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-29-useeffect-buscar-dados/README.md">Roteiro<span class="so-leitor"> Aula 29 · useEffect: buscar dados da API</span></a></p>
+          </li>
+          <li data-busca="Aula 30 · Atividade: ler, prever e alterar Módulo 4 · Base do React Laboratório de Software">
+            <h3>Aula 30 · Atividade: ler, prever e alterar</h3>
+            <p class="info onde">Laboratório de Software · Módulo 4 · Base do React</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-30-atividade-ler-e-alterar/README.md">Roteiro<span class="so-leitor"> Aula 30 · Atividade: ler, prever e alterar</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 5 · Trabalhando com IA <span>3 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-05-trabalhando-com-ia/slides/index.html">Slides<span class="so-leitor"> Módulo 5 · Trabalhando com IA</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 31 · Antes de usar a IA: regras, limites e o primeiro pedido Módulo 5 · Trabalhando com IA Laboratório de Software">
+            <h3>Aula 31 · Antes de usar a IA: regras, limites e o primeiro pedido</h3>
+            <p class="info onde">Laboratório de Software · Módulo 5 · Trabalhando com IA</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-31-antes-de-usar-ia/README.md">Roteiro<span class="so-leitor"> Aula 31 · Antes de usar a IA: regras, limites e o primeiro pedido</span></a></p>
+          </li>
+          <li data-busca="Aula 32 · Ler, testar e corrigir o que a IA escreveu Módulo 5 · Trabalhando com IA Laboratório de Software">
+            <h3>Aula 32 · Ler, testar e corrigir o que a IA escreveu</h3>
+            <p class="info onde">Laboratório de Software · Módulo 5 · Trabalhando com IA</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-32-ler-testar-corrigir/README.md">Roteiro<span class="so-leitor"> Aula 32 · Ler, testar e corrigir o que a IA escreveu</span></a></p>
+          </li>
+          <li data-busca="Aula 33 · O ciclo completo e o registro de pedidos Módulo 5 · Trabalhando com IA Laboratório de Software">
+            <h3>Aula 33 · O ciclo completo e o registro de pedidos</h3>
+            <p class="info onde">Laboratório de Software · Módulo 5 · Trabalhando com IA</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-33-ciclo-e-registro/README.md">Roteiro<span class="so-leitor"> Aula 33 · O ciclo completo e o registro de pedidos</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 6 · Projeto guiado Biblioteca <span>11 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-06-projeto-biblioteca/slides/index.html">Slides<span class="so-leitor"> Módulo 6 · Projeto guiado Biblioteca</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 34 · Projeto e tela de login Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 34 · Projeto e tela de login</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-34-projeto-e-login/README.md">Roteiro<span class="so-leitor"> Aula 34 · Projeto e tela de login</span></a></p>
+          </li>
+          <li data-busca="Aula 35 · Guardar e enviar o token Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 35 · Guardar e enviar o token</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-35-guardar-e-enviar-token/README.md">Roteiro<span class="so-leitor"> Aula 35 · Guardar e enviar o token</span></a></p>
+          </li>
+          <li data-busca="Aula 36 · Layout e painel inicial Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 36 · Layout e painel inicial</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-36-layout-e-painel/README.md">Roteiro<span class="so-leitor"> Aula 36 · Layout e painel inicial</span></a></p>
+          </li>
+          <li data-busca="Aula 37 · Alunos: listar Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 37 · Alunos: listar</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-37-alunos-listar/README.md">Roteiro<span class="so-leitor"> Aula 37 · Alunos: listar</span></a></p>
+          </li>
+          <li data-busca="Aula 38 · Alunos: cadastrar Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 38 · Alunos: cadastrar</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-38-alunos-cadastrar/README.md">Roteiro<span class="so-leitor"> Aula 38 · Alunos: cadastrar</span></a></p>
+          </li>
+          <li data-busca="Aula 39 · Alunos: editar Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 39 · Alunos: editar</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-39-alunos-editar/README.md">Roteiro<span class="so-leitor"> Aula 39 · Alunos: editar</span></a></p>
+          </li>
+          <li data-busca="Aula 40 · Alunos: excluir Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 40 · Alunos: excluir</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-40-alunos-excluir/README.md">Roteiro<span class="so-leitor"> Aula 40 · Alunos: excluir</span></a></p>
+          </li>
+          <li data-busca="Aula 41 · Atividade: Livros (parte 1) Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 41 · Atividade: Livros (parte 1)</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-41-atividade-livros-parte-1/README.md">Roteiro<span class="so-leitor"> Aula 41 · Atividade: Livros (parte 1)</span></a></p>
+          </li>
+          <li data-busca="Aula 42 · Atividade: Livros (parte 2) Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 42 · Atividade: Livros (parte 2)</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-42-atividade-livros-parte-2/README.md">Roteiro<span class="so-leitor"> Aula 42 · Atividade: Livros (parte 2)</span></a></p>
+          </li>
+          <li data-busca="Aula 43 · Correção da atividade de Livros Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 43 · Correção da atividade de Livros</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-43-correcao-livros/README.md">Roteiro<span class="so-leitor"> Aula 43 · Correção da atividade de Livros</span></a></p>
+          </li>
+          <li data-busca="Aula 44 · Ajustes, mensagens, testes e treino da defesa Módulo 6 · Projeto guiado Biblioteca Laboratório de Software">
+            <h3>Aula 44 · Ajustes, mensagens, testes e treino da defesa</h3>
+            <p class="info onde">Laboratório de Software · Módulo 6 · Projeto guiado Biblioteca</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-44-ajustes-testes-e-defesa/README.md">Roteiro<span class="so-leitor"> Aula 44 · Ajustes, mensagens, testes e treino da defesa</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 7 · Projeto das equipes <span>12 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-07-projeto-das-equipes/slides/index.html">Slides<span class="so-leitor"> Módulo 7 · Projeto das equipes</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 45 · Escolha da API, equipes e papéis Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 45 · Escolha da API, equipes e papéis</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-45-api-equipes-e-papeis/README.md">Roteiro<span class="so-leitor"> Aula 45 · Escolha da API, equipes e papéis</span></a></p>
+          </li>
+          <li data-busca="Aula 46 · Conflito no Git, plano e painel do projeto da equipe Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 46 · Conflito no Git, plano e painel do projeto da equipe</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-46-conflito-plano-e-painel/README.md">Roteiro<span class="so-leitor"> Aula 46 · Conflito no Git, plano e painel do projeto da equipe</span></a></p>
+          </li>
+          <li data-busca="Aula 47 · Requisitos e regras do projeto da equipe Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 47 · Requisitos e regras do projeto da equipe</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-47-requisitos-e-regras/README.md">Roteiro<span class="so-leitor"> Aula 47 · Requisitos e regras do projeto da equipe</span></a></p>
+          </li>
+          <li data-busca="Aula 48 · Tabela de testes e primeira entrega parcial Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 48 · Tabela de testes e primeira entrega parcial</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-48-testes-e-primeira-entrega/README.md">Roteiro<span class="so-leitor"> Aula 48 · Tabela de testes e primeira entrega parcial</span></a></p>
+          </li>
+          <li data-busca="Aula 49 · Base, login e sessão Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 49 · Base, login e sessão</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-49-base-login-e-sessao/README.md">Roteiro<span class="so-leitor"> Aula 49 · Base, login e sessão</span></a></p>
+          </li>
+          <li data-busca="Aula 50 · Layout, painel e a primeira listagem Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 50 · Layout, painel e a primeira listagem</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-50-layout-painel-e-listagem/README.md">Roteiro<span class="so-leitor"> Aula 50 · Layout, painel e a primeira listagem</span></a></p>
+          </li>
+          <li data-busca="Aula 51 · Cadastro, edição e exclusão Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 51 · Cadastro, edição e exclusão</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-51-cadastro-edicao-exclusao/README.md">Roteiro<span class="so-leitor"> Aula 51 · Cadastro, edição e exclusão</span></a></p>
+          </li>
+          <li data-busca="Aula 52 · Entrega parcial 2 Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 52 · Entrega parcial 2</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-52-entrega-parcial-2/README.md">Roteiro<span class="so-leitor"> Aula 52 · Entrega parcial 2</span></a></p>
+          </li>
+          <li data-busca="Aula 53 · Ações de estado, tela principal e extras Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 53 · Ações de estado, tela principal e extras</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-53-acoes-tela-e-extras/README.md">Roteiro<span class="so-leitor"> Aula 53 · Ações de estado, tela principal e extras</span></a></p>
+          </li>
+          <li data-busca="Aula 54 · Regra de negócio na tela Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 54 · Regra de negócio na tela</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-54-regras-de-negocio/README.md">Roteiro<span class="so-leitor"> Aula 54 · Regra de negócio na tela</span></a></p>
+          </li>
+          <li data-busca="Aula 55 · Testes, mensagens e ajustes Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 55 · Testes, mensagens e ajustes</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-55-testes-e-ajustes/README.md">Roteiro<span class="so-leitor"> Aula 55 · Testes, mensagens e ajustes</span></a></p>
+          </li>
+          <li data-busca="Aula 56 · Entrega parcial 3: o projeto completo Módulo 7 · Projeto das equipes Laboratório de Software">
+            <h3>Aula 56 · Entrega parcial 3: o projeto completo</h3>
+            <p class="info onde">Laboratório de Software · Módulo 7 · Projeto das equipes</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-56-entrega-parcial-3/README.md">Roteiro<span class="so-leitor"> Aula 56 · Entrega parcial 3: o projeto completo</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Módulo 8 · Fechamento <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-08-fechamento/slides/index.html">Slides<span class="so-leitor"> Módulo 8 · Fechamento</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 57 · Projeto no repositório Módulo 8 · Fechamento Laboratório de Software">
+            <h3>Aula 57 · Projeto no repositório</h3>
+            <p class="info onde">Laboratório de Software · Módulo 8 · Fechamento</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-57-projeto-no-repositorio/README.md">Roteiro<span class="so-leitor"> Aula 57 · Projeto no repositório</span></a></p>
+          </li>
+          <li data-busca="Aula 58 · Apresentações e defesa oral, parte 1 Módulo 8 · Fechamento Laboratório de Software">
+            <h3>Aula 58 · Apresentações e defesa oral, parte 1</h3>
+            <p class="info onde">Laboratório de Software · Módulo 8 · Fechamento</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-58-apresentacoes-e-defesa-1/README.md">Roteiro<span class="so-leitor"> Aula 58 · Apresentações e defesa oral, parte 1</span></a></p>
+          </li>
+          <li data-busca="Aula 59 · Apresentações e defesa oral, parte 2 Módulo 8 · Fechamento Laboratório de Software">
+            <h3>Aula 59 · Apresentações e defesa oral, parte 2</h3>
+            <p class="info onde">Laboratório de Software · Módulo 8 · Fechamento</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-59-apresentacoes-e-defesa-2/README.md">Roteiro<span class="so-leitor"> Aula 59 · Apresentações e defesa oral, parte 2</span></a></p>
+          </li>
+          <li data-busca="Aula 60 · Feedback e encerramento Módulo 8 · Fechamento Laboratório de Software">
+            <h3>Aula 60 · Feedback e encerramento</h3>
+            <p class="info onde">Laboratório de Software · Módulo 8 · Fechamento</p>
+            <p class="acoes"><a class="baixar" href="https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-60-feedback-e-encerramento/README.md">Roteiro<span class="so-leitor"> Aula 60 · Feedback e encerramento</span></a></p>
+          </li>
+        </ol>
+      </details>
+    </section>
+    <section class="disciplina semestre" id="d-gestao-de-startups" data-id="gestao-de-startups" style="--claro:#9d2a63;--escuro:#ff9cc8">
+      <a class="voltar" href="#/">&#8592; Disciplinas</a>
+      <h2 tabindex="-1">Gestão de Startups</h2>
+      
+      <details class="modulo" open>
+        <summary>Bloco 1 · Inovar e empreender <span>3 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-01-inovar-e-empreender/slides/index.html">Slides<span class="so-leitor"> Bloco 1 · Inovar e empreender</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 01 · Apresentação, criatividade e inovação, ecossistema de inovação no Ceará Bloco 1 · Inovar e empreender Gestão de Startups">
+            <h3>Aula 01 · Apresentação, criatividade e inovação, ecossistema de inovação no Ceará</h3>
+            <p class="info onde">Gestão de Startups · Bloco 1 · Inovar e empreender</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-01-criatividade-e-inovacao.html">Folha para imprimir<span class="so-leitor"> Aula 01 · Apresentação, criatividade e inovação, ecossistema de inovação no Ceará</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/01-criatividade-e-inovacao.html">Exemplo preenchido<span class="so-leitor"> Aula 01 · Apresentação, criatividade e inovação, ecossistema de inovação no Ceará</span></a></p>
+          </li>
+          <li data-busca="Aula 02 · Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes Bloco 1 · Inovar e empreender Gestão de Startups">
+            <h3>Aula 02 · Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes</h3>
+            <p class="info onde">Gestão de Startups · Bloco 1 · Inovar e empreender</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/portfolio/capa-e-indice.html">Folha para imprimir (capa e índice)<span class="so-leitor"> Aula 02 · Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/portfolio/ficha-da-equipe.html">Folha para imprimir (ficha da equipe)<span class="so-leitor"> Aula 02 · Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/portfolio/registro-de-contribuicao.html">Folha para imprimir (registro de contribuição)<span class="so-leitor"> Aula 02 · Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/02-ficha-da-equipe.html">Exemplo preenchido (ficha da equipe)<span class="so-leitor"> Aula 02 · Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/02-registro-de-contribuicao.html">Exemplo preenchido (registro de contribuição)<span class="so-leitor"> Aula 02 · Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes</span></a></p>
+          </li>
+          <li data-busca="Aula 03 · Geração de ideias: brainstorming, associação de ideias e card sorting; tema da equipe Bloco 1 · Inovar e empreender Gestão de Startups">
+            <h3>Aula 03 · Geração de ideias: brainstorming, associação de ideias e card sorting; tema da equipe</h3>
+            <p class="info onde">Gestão de Startups · Bloco 1 · Inovar e empreender</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-03a-associacao-e-brainstorming.html">Folha para imprimir (03a)<span class="so-leitor"> Aula 03 · Geração de ideias: brainstorming, associação de ideias e card sorting; tema da equipe</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-03b-cartoes-e-tema.html">Folha para imprimir (03b)<span class="so-leitor"> Aula 03 · Geração de ideias: brainstorming, associação de ideias e card sorting; tema da equipe</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/03a-associacao-e-brainstorming.html">Exemplo preenchido (03a)<span class="so-leitor"> Aula 03 · Geração de ideias: brainstorming, associação de ideias e card sorting; tema da equipe</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/03b-cartoes-e-tema.html">Exemplo preenchido (03b)<span class="so-leitor"> Aula 03 · Geração de ideias: brainstorming, associação de ideias e card sorting; tema da equipe</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Bloco 2 · Problema e mercado <span>5 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-02-problema-e-mercado/slides/index.html">Slides<span class="so-leitor"> Bloco 2 · Problema e mercado</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 04 · Necessidade, desejo e demanda; dores do consumidor; matriz necessidade x importância Bloco 2 · Problema e mercado Gestão de Startups">
+            <h3>Aula 04 · Necessidade, desejo e demanda; dores do consumidor; matriz necessidade x importância</h3>
+            <p class="info onde">Gestão de Startups · Bloco 2 · Problema e mercado</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-04-matriz-necessidade-importancia.html">Folha para imprimir<span class="so-leitor"> Aula 04 · Necessidade, desejo e demanda; dores do consumidor; matriz necessidade x importância</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/04-matriz-necessidade-importancia.html">Exemplo preenchido<span class="so-leitor"> Aula 04 · Necessidade, desejo e demanda; dores do consumidor; matriz necessidade x importância</span></a></p>
+          </li>
+          <li data-busca="Aula 05 · Das dores à ideia de negócio; o problema que a equipe vai resolver Bloco 2 · Problema e mercado Gestão de Startups">
+            <h3>Aula 05 · Das dores à ideia de negócio; o problema que a equipe vai resolver</h3>
+            <p class="info onde">Gestão de Startups · Bloco 2 · Problema e mercado</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-05-escolha-do-problema.html">Folha para imprimir<span class="so-leitor"> Aula 05 · Das dores à ideia de negócio; o problema que a equipe vai resolver</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/05-escolha-do-problema.html">Exemplo preenchido<span class="so-leitor"> Aula 05 · Das dores à ideia de negócio; o problema que a equipe vai resolver</span></a></p>
+          </li>
+          <li data-busca="Aula 06 · Análise de macroambiente e da concorrência Bloco 2 · Problema e mercado Gestão de Startups">
+            <h3>Aula 06 · Análise de macroambiente e da concorrência</h3>
+            <p class="info onde">Gestão de Startups · Bloco 2 · Problema e mercado</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-06a-macroambiente.html">Folha para imprimir (06a)<span class="so-leitor"> Aula 06 · Análise de macroambiente e da concorrência</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-06b-concorrentes.html">Folha para imprimir (06b)<span class="so-leitor"> Aula 06 · Análise de macroambiente e da concorrência</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/06a-macroambiente.html">Exemplo preenchido (06a)<span class="so-leitor"> Aula 06 · Análise de macroambiente e da concorrência</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/06b-concorrentes.html">Exemplo preenchido (06b)<span class="so-leitor"> Aula 06 · Análise de macroambiente e da concorrência</span></a></p>
+          </li>
+          <li data-busca="Aula 07 · Análise SWOT, matriz CSD e geração de insights Bloco 2 · Problema e mercado Gestão de Startups">
+            <h3>Aula 07 · Análise SWOT, matriz CSD e geração de insights</h3>
+            <p class="info onde">Gestão de Startups · Bloco 2 · Problema e mercado</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-07a-swot.html">Folha para imprimir (07a)<span class="so-leitor"> Aula 07 · Análise SWOT, matriz CSD e geração de insights</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-07b-csd-e-insights.html">Folha para imprimir (07b)<span class="so-leitor"> Aula 07 · Análise SWOT, matriz CSD e geração de insights</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/07a-swot.html">Exemplo preenchido (07a)<span class="so-leitor"> Aula 07 · Análise SWOT, matriz CSD e geração de insights</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/07b-csd-e-insights.html">Exemplo preenchido (07b)<span class="so-leitor"> Aula 07 · Análise SWOT, matriz CSD e geração de insights</span></a></p>
+          </li>
+          <li data-busca="Aula 08 · Público-alvo e persona Bloco 2 · Problema e mercado Gestão de Startups">
+            <h3>Aula 08 · Público-alvo e persona</h3>
+            <p class="info onde">Gestão de Startups · Bloco 2 · Problema e mercado</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-08-persona.html">Folha para imprimir<span class="so-leitor"> Aula 08 · Público-alvo e persona</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/08-persona.html">Exemplo preenchido<span class="so-leitor"> Aula 08 · Público-alvo e persona</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Bloco 3 · Valor e modelo de negócio <span>5 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-03-valor-e-modelo/slides/index.html">Slides<span class="so-leitor"> Bloco 3 · Valor e modelo de negócio</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 09 · Proposta de valor e o canvas da proposta de valor Bloco 3 · Valor e modelo de negócio Gestão de Startups">
+            <h3>Aula 09 · Proposta de valor e o canvas da proposta de valor</h3>
+            <p class="info onde">Gestão de Startups · Bloco 3 · Valor e modelo de negócio</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-09-canvas-da-proposta-de-valor.html">Folha para imprimir<span class="so-leitor"> Aula 09 · Proposta de valor e o canvas da proposta de valor</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/09-canvas-da-proposta-de-valor.html">Exemplo preenchido<span class="so-leitor"> Aula 09 · Proposta de valor e o canvas da proposta de valor</span></a></p>
+          </li>
+          <li data-busca="Aula 10 · Apresentação das propostas de valor, com avaliação pela turma Bloco 3 · Valor e modelo de negócio Gestão de Startups">
+            <h3>Aula 10 · Apresentação das propostas de valor, com avaliação pela turma</h3>
+            <p class="info onde">Gestão de Startups · Bloco 3 · Valor e modelo de negócio</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html">Folha para imprimir<span class="so-leitor"> Aula 10 · Apresentação das propostas de valor, com avaliação pela turma</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/10-feedback-entre-equipes.html">Exemplo preenchido<span class="so-leitor"> Aula 10 · Apresentação das propostas de valor, com avaliação pela turma</span></a></p>
+          </li>
+          <li data-busca="Aula 11 · Modelagem de negócios e o Business Model Canvas (BMC) Bloco 3 · Valor e modelo de negócio Gestão de Startups">
+            <h3>Aula 11 · Modelagem de negócios e o Business Model Canvas (BMC)</h3>
+            <p class="info onde">Gestão de Startups · Bloco 3 · Valor e modelo de negócio</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-11-modelo-de-negocios.html">Folha para imprimir<span class="so-leitor"> Aula 11 · Modelagem de negócios e o Business Model Canvas (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html">Exemplo preenchido<span class="so-leitor"> Aula 11 · Modelagem de negócios e o Business Model Canvas (BMC)</span></a></p>
+          </li>
+          <li data-busca="Aula 12 · Preenchimento do modelo de negócios (BMC) Bloco 3 · Valor e modelo de negócio Gestão de Startups">
+            <h3>Aula 12 · Preenchimento do modelo de negócios (BMC)</h3>
+            <p class="info onde">Gestão de Startups · Bloco 3 · Valor e modelo de negócio</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-11-modelo-de-negocios.html">Folha para imprimir (11)<span class="so-leitor"> Aula 12 · Preenchimento do modelo de negócios (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-12-preco-custo-equilibrio.html">Folha para imprimir (12)<span class="so-leitor"> Aula 12 · Preenchimento do modelo de negócios (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html">Exemplo preenchido (11)<span class="so-leitor"> Aula 12 · Preenchimento do modelo de negócios (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/12-preco-custo-equilibrio.html">Exemplo preenchido (12)<span class="so-leitor"> Aula 12 · Preenchimento do modelo de negócios (BMC)</span></a></p>
+          </li>
+          <li data-busca="Aula 13 · Revisão e apresentação do modelo de negócios (BMC) Bloco 3 · Valor e modelo de negócio Gestão de Startups">
+            <h3>Aula 13 · Revisão e apresentação do modelo de negócios (BMC)</h3>
+            <p class="info onde">Gestão de Startups · Bloco 3 · Valor e modelo de negócio</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html">Folha para imprimir (10)<span class="so-leitor"> Aula 13 · Revisão e apresentação do modelo de negócios (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-11-modelo-de-negocios.html">Folha para imprimir (11)<span class="so-leitor"> Aula 13 · Revisão e apresentação do modelo de negócios (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-12-preco-custo-equilibrio.html">Folha para imprimir (12)<span class="so-leitor"> Aula 13 · Revisão e apresentação do modelo de negócios (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html">Exemplo preenchido (11)<span class="so-leitor"> Aula 13 · Revisão e apresentação do modelo de negócios (BMC)</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/12-preco-custo-equilibrio.html">Exemplo preenchido (12)<span class="so-leitor"> Aula 13 · Revisão e apresentação do modelo de negócios (BMC)</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Bloco 4 · Validar e prototipar <span>4 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-04-validar-e-prototipar/slides/index.html">Slides<span class="so-leitor"> Bloco 4 · Validar e prototipar</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas Bloco 4 · Validar e prototipar Gestão de Startups">
+            <h3>Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas</h3>
+            <p class="info onde">Gestão de Startups · Bloco 4 · Validar e prototipar</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14a-cartao-de-teste.html">Folha para imprimir (14a)<span class="so-leitor"> Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14b-roteiro-de-aplicacao.html">Folha para imprimir (14b)<span class="so-leitor"> Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14c-registro-das-respostas.html">Folha para imprimir (14c)<span class="so-leitor"> Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/14a-cartao-de-teste.html">Exemplo preenchido (14a)<span class="so-leitor"> Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/14b-roteiro-de-aplicacao.html">Exemplo preenchido (14b)<span class="so-leitor"> Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/14c-registro-das-respostas.html">Exemplo preenchido (14c)<span class="so-leitor"> Aula 14 · Validação de hipóteses: cartões de teste, questionário ou conversas curtas</span></a></p>
+          </li>
+          <li data-busca="Aula 15 · Resultados da validação e cartões de aprendizagem Bloco 4 · Validar e prototipar Gestão de Startups">
+            <h3>Aula 15 · Resultados da validação e cartões de aprendizagem</h3>
+            <p class="info onde">Gestão de Startups · Bloco 4 · Validar e prototipar</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14c-registro-das-respostas.html">Folha para imprimir (14c)<span class="so-leitor"> Aula 15 · Resultados da validação e cartões de aprendizagem</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-15-cartao-de-aprendizagem.html">Folha para imprimir (15)<span class="so-leitor"> Aula 15 · Resultados da validação e cartões de aprendizagem</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/15-cartao-de-aprendizagem.html">Exemplo preenchido<span class="so-leitor"> Aula 15 · Resultados da validação e cartões de aprendizagem</span></a></p>
+          </li>
+          <li data-busca="Aula 16 · Design thinking e MVP: concierge, mágico de Oz e fumaça Bloco 4 · Validar e prototipar Gestão de Startups">
+            <h3>Aula 16 · Design thinking e MVP: concierge, mágico de Oz e fumaça</h3>
+            <p class="info onde">Gestão de Startups · Bloco 4 · Validar e prototipar</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-16-planejamento-do-mvp.html">Folha para imprimir<span class="so-leitor"> Aula 16 · Design thinking e MVP: concierge, mágico de Oz e fumaça</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/16-planejamento-do-mvp.html">Exemplo preenchido<span class="so-leitor"> Aula 16 · Design thinking e MVP: concierge, mágico de Oz e fumaça</span></a></p>
+          </li>
+          <li data-busca="Aula 17 · Construindo o MVP Bloco 4 · Validar e prototipar Gestão de Startups">
+            <h3>Aula 17 · Construindo o MVP</h3>
+            <p class="info onde">Gestão de Startups · Bloco 4 · Validar e prototipar</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-17-mvp-da-equipe.html">Folha para imprimir<span class="so-leitor"> Aula 17 · Construindo o MVP</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/17-mvp-da-equipe.html">Exemplo preenchido<span class="so-leitor"> Aula 17 · Construindo o MVP</span></a></p>
+          </li>
+        </ol>
+      </details>
+      <details class="modulo">
+        <summary>Bloco 5 · Pitch e Demo Day <span>3 aulas</span></summary>
+        <p class="acoes slides"><a class="abrir" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-05-pitch-e-demo-day/slides/index.html">Slides<span class="so-leitor"> Bloco 5 · Pitch e Demo Day</span></a></p>
+        <ol class="aulas">
+          <li data-busca="Aula 18 · Apresentações de impacto, o que é pitch e como montar Bloco 5 · Pitch e Demo Day Gestão de Startups">
+            <h3>Aula 18 · Apresentações de impacto, o que é pitch e como montar</h3>
+            <p class="info onde">Gestão de Startups · Bloco 5 · Pitch e Demo Day</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-18-roteiro-do-pitch.html">Folha para imprimir<span class="so-leitor"> Aula 18 · Apresentações de impacto, o que é pitch e como montar</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/18-roteiro-do-pitch.html">Exemplo preenchido<span class="so-leitor"> Aula 18 · Apresentações de impacto, o que é pitch e como montar</span></a></p>
+          </li>
+          <li data-busca="Aula 19 · Treino de pitch Bloco 5 · Pitch e Demo Day Gestão de Startups">
+            <h3>Aula 19 · Treino de pitch</h3>
+            <p class="info onde">Gestão de Startups · Bloco 5 · Pitch e Demo Day</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-19-ficha-de-treino-de-pitch.html">Folha para imprimir<span class="so-leitor"> Aula 19 · Treino de pitch</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/19-ficha-de-treino-de-pitch.html">Exemplo preenchido<span class="so-leitor"> Aula 19 · Treino de pitch</span></a></p>
+          </li>
+          <li data-busca="Aula 20 · Demo Day Bloco 5 · Pitch e Demo Day Gestão de Startups">
+            <h3>Aula 20 · Demo Day</h3>
+            <p class="info onde">Gestão de Startups · Bloco 5 · Pitch e Demo Day</p>
+            <p class="acoes"><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html">Folha para imprimir (10)<span class="so-leitor"> Aula 20 · Demo Day</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-20-preparacao-do-demo-day.html">Folha para imprimir (20)<span class="so-leitor"> Aula 20 · Demo Day</span></a><a class="baixar" href="https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/20-preparacao-do-demo-day.html">Exemplo preenchido<span class="so-leitor"> Aula 20 · Demo Day</span></a></p>
+          </li>
+        </ol>
+      </details>
+    </section>
+
+    <section class="disciplina" id="d-banco-de-dados" data-id="banco-de-dados" style="--claro:#0b5cad;--escuro:#7ab8ff">
+      <a class="voltar" href="#/">&#8592; Disciplinas</a>
+      <h2 tabindex="-1">Banco de Dados</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por tipo">
+        <button type="button" data-tipo="" aria-pressed="true">Todos</button>
+        <button type="button" data-tipo="apostila" aria-pressed="false">Apostila</button><button type="button" data-tipo="slides" aria-pressed="false">Slides</button><button type="button" data-tipo="lista" aria-pressed="false">Lista</button><button type="button" data-tipo="atividade" aria-pressed="false">Atividade</button>
+      </div>
+      <ol class="materiais">
+        <li data-tipo="apostila" data-busca="Visão geral de banco de dados Apostila Banco de Dados">
+          <h3>Visão geral de banco de dados</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 261 KB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-01-apostila-visao-geral.pdf">Abrir<span class="so-leitor"> Visão geral de banco de dados</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-01-apostila-visao-geral.pdf" download>Baixar<span class="so-leitor"> Visão geral de banco de dados</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Visão geral de banco de dados Slides Banco de Dados">
+          <h3>Visão geral de banco de dados</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 964 KB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-02-slides-visao-geral.pdf">Abrir<span class="so-leitor"> Visão geral de banco de dados</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-02-slides-visao-geral.pdf" download>Baixar<span class="so-leitor"> Visão geral de banco de dados</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Modelagem de dados Slides Banco de Dados">
+          <h3>Modelagem de dados</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 1006 KB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-03-slides-modelagem.pdf">Abrir<span class="so-leitor"> Modelagem de dados</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-03-slides-modelagem.pdf" download>Baixar<span class="so-leitor"> Modelagem de dados</span></a>
+          </p>
+        </li>
+        <li data-tipo="lista" data-busca="Relacionamentos Lista Banco de Dados">
+          <h3>Relacionamentos</h3>
+          <p class="info"><span class="selo">Lista</span> PDF &middot; 7 KB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-04-lista-relacionamentos.pdf">Abrir<span class="so-leitor"> Relacionamentos</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-04-lista-relacionamentos.pdf" download>Baixar<span class="so-leitor"> Relacionamentos</span></a>
+          </p>
+        </li>
+        <li data-tipo="atividade" data-busca="Relacionamentos no brModelo Atividade Banco de Dados">
+          <h3>Relacionamentos no brModelo</h3>
+          <p class="info"><span class="selo">Atividade</span> PDF &middot; 9 KB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-05-atividade-relacionamentos-brmodelo.pdf">Abrir<span class="so-leitor"> Relacionamentos no brModelo</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-05-atividade-relacionamentos-brmodelo.pdf" download>Baixar<span class="so-leitor"> Relacionamentos no brModelo</span></a>
+          </p>
+        </li>
+        <li data-tipo="atividade" data-busca="Modelo lógico no brModelo Atividade Banco de Dados">
+          <h3>Modelo lógico no brModelo</h3>
+          <p class="info"><span class="selo">Atividade</span> PDF &middot; 57 KB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-06-atividade-modelo-logico-brmodelo.pdf">Abrir<span class="so-leitor"> Modelo lógico no brModelo</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-06-atividade-modelo-logico-brmodelo.pdf" download>Baixar<span class="so-leitor"> Modelo lógico no brModelo</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Modelo físico e SQL Slides Banco de Dados">
+          <h3>Modelo físico e SQL</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 1.6 MB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-07-slides-sql.pdf">Abrir<span class="so-leitor"> Modelo físico e SQL</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-07-slides-sql.pdf" download>Baixar<span class="so-leitor"> Modelo físico e SQL</span></a>
+          </p>
+        </li>
+        <li data-tipo="lista" data-busca="SQL no projeto Biblioteca Lista Banco de Dados">
+          <h3>SQL no projeto Biblioteca</h3>
+          <p class="info"><span class="selo">Lista</span> PDF &middot; 20 KB<span class="onde"> &middot; Banco de Dados</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/banco-de-dados/bd-08-lista-sql-biblioteca.pdf">Abrir<span class="so-leitor"> SQL no projeto Biblioteca</span></a>
+            <a class="baixar" href="disciplinas/banco-de-dados/bd-08-lista-sql-biblioteca.pdf" download>Baixar<span class="so-leitor"> SQL no projeto Biblioteca</span></a>
+          </p>
+        </li>
+      </ol>
+    </section>
+    <section class="disciplina" id="d-gerenciador-de-conteudo" data-id="gerenciador-de-conteudo" style="--claro:#7a3db8;--escuro:#cda6ff">
+      <a class="voltar" href="#/">&#8592; Disciplinas</a>
+      <h2 tabindex="-1">Gerenciador de Conteúdo</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por tipo">
+        <button type="button" data-tipo="" aria-pressed="true">Todos</button>
+        <button type="button" data-tipo="apostila" aria-pressed="false">Apostila</button><button type="button" data-tipo="slides" aria-pressed="false">Slides</button><button type="button" data-tipo="guia" aria-pressed="false">Guia</button><button type="button" data-tipo="atividade" aria-pressed="false">Atividade</button>
+      </div>
+      <ol class="materiais">
+        <li data-tipo="apostila" data-busca="Projeto Express com MVC Apostila Gerenciador de Conteúdo">
+          <h3>Projeto Express com MVC</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 244 KB<span class="onde"> &middot; Gerenciador de Conteúdo</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/gerenciador-de-conteudo/gc-01-apostila-express-mvc.pdf">Abrir<span class="so-leitor"> Projeto Express com MVC</span></a>
+            <a class="baixar" href="disciplinas/gerenciador-de-conteudo/gc-01-apostila-express-mvc.pdf" download>Baixar<span class="so-leitor"> Projeto Express com MVC</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Handlebars Slides Gerenciador de Conteúdo">
+          <h3>Handlebars</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 258 KB<span class="onde"> &middot; Gerenciador de Conteúdo</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/gerenciador-de-conteudo/gc-02-slides-handlebars.pdf">Abrir<span class="so-leitor"> Handlebars</span></a>
+            <a class="baixar" href="disciplinas/gerenciador-de-conteudo/gc-02-slides-handlebars.pdf" download>Baixar<span class="so-leitor"> Handlebars</span></a>
+          </p>
+        </li>
+        <li data-tipo="atividade" data-busca="Biblioteca da escola Atividade Gerenciador de Conteúdo">
+          <h3>Biblioteca da escola</h3>
+          <p class="info"><span class="selo">Atividade</span> PDF &middot; 159 KB<span class="onde"> &middot; Gerenciador de Conteúdo</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/gerenciador-de-conteudo/gc-03-atividade-biblioteca.pdf">Abrir<span class="so-leitor"> Biblioteca da escola</span></a>
+            <a class="baixar" href="disciplinas/gerenciador-de-conteudo/gc-03-atividade-biblioteca.pdf" download>Baixar<span class="so-leitor"> Biblioteca da escola</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Editar e excluir Slides Gerenciador de Conteúdo">
+          <h3>Editar e excluir</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 209 KB<span class="onde"> &middot; Gerenciador de Conteúdo</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/gerenciador-de-conteudo/gc-04-slides-editar-excluir.pdf">Abrir<span class="so-leitor"> Editar e excluir</span></a>
+            <a class="baixar" href="disciplinas/gerenciador-de-conteudo/gc-04-slides-editar-excluir.pdf" download>Baixar<span class="so-leitor"> Editar e excluir</span></a>
+          </p>
+        </li>
+        <li data-tipo="guia" data-busca="Os 4 métodos HTTP com Prisma Guia Gerenciador de Conteúdo">
+          <h3>Os 4 métodos HTTP com Prisma</h3>
+          <p class="info"><span class="selo">Guia</span> PDF &middot; 409 KB<span class="onde"> &middot; Gerenciador de Conteúdo</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/gerenciador-de-conteudo/gc-05-guia-metodos-http.pdf">Abrir<span class="so-leitor"> Os 4 métodos HTTP com Prisma</span></a>
+            <a class="baixar" href="disciplinas/gerenciador-de-conteudo/gc-05-guia-metodos-http.pdf" download>Baixar<span class="so-leitor"> Os 4 métodos HTTP com Prisma</span></a>
+          </p>
+        </li>
+      </ol>
+    </section>
+    <section class="disciplina" id="d-logica-de-programacao" data-id="logica-de-programacao" style="--claro:#0f7048;--escuro:#5fd3a0">
+      <a class="voltar" href="#/">&#8592; Disciplinas</a>
+      <h2 tabindex="-1">Lógica de Programação</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por tipo">
+        <button type="button" data-tipo="" aria-pressed="true">Todos</button>
+        <button type="button" data-tipo="apostila" aria-pressed="false">Apostila</button><button type="button" data-tipo="slides" aria-pressed="false">Slides</button><button type="button" data-tipo="guia" aria-pressed="false">Guia</button><button type="button" data-tipo="lista" aria-pressed="false">Lista</button><button type="button" data-tipo="atividade" aria-pressed="false">Atividade</button>
+      </div>
+      <ol class="materiais">
+        <li data-tipo="apostila" data-busca="Fundamentos de lógica (módulo 1) Apostila Lógica de Programação">
+          <h3>Fundamentos de lógica (módulo 1)</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 261 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-01-apostila-fundamentos-logica.pdf">Abrir<span class="so-leitor"> Fundamentos de lógica (módulo 1)</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-01-apostila-fundamentos-logica.pdf" download>Baixar<span class="so-leitor"> Fundamentos de lógica (módulo 1)</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Linguagens e Python (módulo 2) Apostila Lógica de Programação">
+          <h3>Linguagens e Python (módulo 2)</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 237 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-02-apostila-linguagens-python.pdf">Abrir<span class="so-leitor"> Linguagens e Python (módulo 2)</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-02-apostila-linguagens-python.pdf" download>Baixar<span class="so-leitor"> Linguagens e Python (módulo 2)</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Operadores relacionais e lógicos Slides Lógica de Programação">
+          <h3>Operadores relacionais e lógicos</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 175 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-03-slides-operadores-logicos.pdf">Abrir<span class="so-leitor"> Operadores relacionais e lógicos</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-03-slides-operadores-logicos.pdf" download>Baixar<span class="so-leitor"> Operadores relacionais e lógicos</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Estruturas de condição Slides Lógica de Programação">
+          <h3>Estruturas de condição</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 157 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-04-slides-condicionais.pdf">Abrir<span class="so-leitor"> Estruturas de condição</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-04-slides-condicionais.pdf" download>Baixar<span class="so-leitor"> Estruturas de condição</span></a>
+          </p>
+        </li>
+        <li data-tipo="guia" data-busca="If, elif e else Guia Lógica de Programação">
+          <h3>If, elif e else</h3>
+          <p class="info"><span class="selo">Guia</span> PDF &middot; 10 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-05-guia-if-elif-else.pdf">Abrir<span class="so-leitor"> If, elif e else</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-05-guia-if-elif-else.pdf" download>Baixar<span class="so-leitor"> If, elif e else</span></a>
+          </p>
+        </li>
+        <li data-tipo="atividade" data-busca="Condições combinadas Atividade Lógica de Programação">
+          <h3>Condições combinadas</h3>
+          <p class="info"><span class="selo">Atividade</span> PDF &middot; 12 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-06-atividade-condicoes-combinadas.pdf">Abrir<span class="so-leitor"> Condições combinadas</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-06-atividade-condicoes-combinadas.pdf" download>Baixar<span class="so-leitor"> Condições combinadas</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Repetição com while e for Slides Lógica de Programação">
+          <h3>Repetição com while e for</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 472 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-07-slides-repeticao.pdf">Abrir<span class="so-leitor"> Repetição com while e for</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-07-slides-repeticao.pdf" download>Baixar<span class="so-leitor"> Repetição com while e for</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Listas, dicionários e laço for Slides Lógica de Programação">
+          <h3>Listas, dicionários e laço for</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 4.4 MB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-08-slides-listas-dicionarios.pdf">Abrir<span class="so-leitor"> Listas, dicionários e laço for</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-08-slides-listas-dicionarios.pdf" download>Baixar<span class="so-leitor"> Listas, dicionários e laço for</span></a>
+          </p>
+        </li>
+        <li data-tipo="lista" data-busca="Laço for e listas Lista Lógica de Programação">
+          <h3>Laço for e listas</h3>
+          <p class="info"><span class="selo">Lista</span> PDF &middot; 211 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-09-lista-laco-for.pdf">Abrir<span class="so-leitor"> Laço for e listas</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-09-lista-laco-for.pdf" download>Baixar<span class="so-leitor"> Laço for e listas</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Operadores e funções Slides Lógica de Programação">
+          <h3>Operadores e funções</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 842 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-10-slides-operadores-funcoes.pdf">Abrir<span class="so-leitor"> Operadores e funções</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-10-slides-operadores-funcoes.pdf" download>Baixar<span class="so-leitor"> Operadores e funções</span></a>
+          </p>
+        </li>
+        <li data-tipo="lista" data-busca="Funções (em sala) Lista Lógica de Programação">
+          <h3>Funções (em sala)</h3>
+          <p class="info"><span class="selo">Lista</span> PDF &middot; 53 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-11-lista-funcoes.pdf">Abrir<span class="so-leitor"> Funções (em sala)</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-11-lista-funcoes.pdf" download>Baixar<span class="so-leitor"> Funções (em sala)</span></a>
+          </p>
+        </li>
+        <li data-tipo="lista" data-busca="Funções (laboratório) Lista Lógica de Programação">
+          <h3>Funções (laboratório)</h3>
+          <p class="info"><span class="selo">Lista</span> PDF &middot; 58 KB<span class="onde"> &middot; Lógica de Programação</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/logica-de-programacao/lp-12-lista-funcoes-pratica.pdf">Abrir<span class="so-leitor"> Funções (laboratório)</span></a>
+            <a class="baixar" href="disciplinas/logica-de-programacao/lp-12-lista-funcoes-pratica.pdf" download>Baixar<span class="so-leitor"> Funções (laboratório)</span></a>
+          </p>
+        </li>
+      </ol>
+    </section>
+    <section class="disciplina" id="d-redes-de-computadores" data-id="redes-de-computadores" style="--claro:#a3470a;--escuro:#ffab6b">
+      <a class="voltar" href="#/">&#8592; Disciplinas</a>
+      <h2 tabindex="-1">Redes de Computadores</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por tipo">
+        <button type="button" data-tipo="" aria-pressed="true">Todos</button>
+        <button type="button" data-tipo="apostila" aria-pressed="false">Apostila</button><button type="button" data-tipo="slides" aria-pressed="false">Slides</button><button type="button" data-tipo="atividade" aria-pressed="false">Atividade</button>
+      </div>
+      <ol class="materiais">
+        <li data-tipo="apostila" data-busca="Fundamentos de redes Apostila Redes de Computadores">
+          <h3>Fundamentos de redes</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 204 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-01-apostila-fundamentos.pdf">Abrir<span class="so-leitor"> Fundamentos de redes</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-01-apostila-fundamentos.pdf" download>Baixar<span class="so-leitor"> Fundamentos de redes</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Componentes de rede Slides Redes de Computadores">
+          <h3>Componentes de rede</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 620 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-02-slides-componentes.pdf">Abrir<span class="so-leitor"> Componentes de rede</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-02-slides-componentes.pdf" download>Baixar<span class="so-leitor"> Componentes de rede</span></a>
+          </p>
+        </li>
+        <li data-tipo="atividade" data-busca="Componentes de rede Atividade Redes de Computadores">
+          <h3>Componentes de rede</h3>
+          <p class="info"><span class="selo">Atividade</span> PDF &middot; 571 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-03-atividade-componentes.pdf">Abrir<span class="so-leitor"> Componentes de rede</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-03-atividade-componentes.pdf" download>Baixar<span class="so-leitor"> Componentes de rede</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Cabeamento estruturado Apostila Redes de Computadores">
+          <h3>Cabeamento estruturado</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 186 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-04-apostila-cabeamento.pdf">Abrir<span class="so-leitor"> Cabeamento estruturado</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-04-apostila-cabeamento.pdf" download>Baixar<span class="so-leitor"> Cabeamento estruturado</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Redes sem fio e topologias Apostila Redes de Computadores">
+          <h3>Redes sem fio e topologias</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 129 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-05-apostila-redes-sem-fio.pdf">Abrir<span class="so-leitor"> Redes sem fio e topologias</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-05-apostila-redes-sem-fio.pdf" download>Baixar<span class="so-leitor"> Redes sem fio e topologias</span></a>
+          </p>
+        </li>
+        <li data-tipo="atividade" data-busca="Redes sem fio e topologias Atividade Redes de Computadores">
+          <h3>Redes sem fio e topologias</h3>
+          <p class="info"><span class="selo">Atividade</span> PDF &middot; 74 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-06-atividade-redes-sem-fio.pdf">Abrir<span class="so-leitor"> Redes sem fio e topologias</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-06-atividade-redes-sem-fio.pdf" download>Baixar<span class="so-leitor"> Redes sem fio e topologias</span></a>
+          </p>
+        </li>
+        <li data-tipo="atividade" data-busca="Configurar um roteador Atividade Redes de Computadores">
+          <h3>Configurar um roteador</h3>
+          <p class="info"><span class="selo">Atividade</span> PDF &middot; 71 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-07-atividade-roteador.pdf">Abrir<span class="so-leitor"> Configurar um roteador</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-07-atividade-roteador.pdf" download>Baixar<span class="so-leitor"> Configurar um roteador</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Modelos OSI e TCP/IP Apostila Redes de Computadores">
+          <h3>Modelos OSI e TCP/IP</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 230 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-08-apostila-modelos-osi-tcp-ip.pdf">Abrir<span class="so-leitor"> Modelos OSI e TCP/IP</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-08-apostila-modelos-osi-tcp-ip.pdf" download>Baixar<span class="so-leitor"> Modelos OSI e TCP/IP</span></a>
+          </p>
+        </li>
+        <li data-tipo="slides" data-busca="Camada de aplicação na prática Slides Redes de Computadores">
+          <h3>Camada de aplicação na prática</h3>
+          <p class="info"><span class="selo">Slides</span> PDF &middot; 2.3 MB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-09-slides-pratica-aplicacao.pdf">Abrir<span class="so-leitor"> Camada de aplicação na prática</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-09-slides-pratica-aplicacao.pdf" download>Baixar<span class="so-leitor"> Camada de aplicação na prática</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Protocolos e numeração binária Apostila Redes de Computadores">
+          <h3>Protocolos e numeração binária</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 252 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-10-apostila-protocolos-binario.pdf">Abrir<span class="so-leitor"> Protocolos e numeração binária</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-10-apostila-protocolos-binario.pdf" download>Baixar<span class="so-leitor"> Protocolos e numeração binária</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Endereçamento IP e segurança Apostila Redes de Computadores">
+          <h3>Endereçamento IP e segurança</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 534 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-11-apostila-ip-seguranca.pdf">Abrir<span class="so-leitor"> Endereçamento IP e segurança</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-11-apostila-ip-seguranca.pdf" download>Baixar<span class="so-leitor"> Endereçamento IP e segurança</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Compartilhamento e armazenamento Apostila Redes de Computadores">
+          <h3>Compartilhamento e armazenamento</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 186 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-12-apostila-compartilhamento.pdf">Abrir<span class="so-leitor"> Compartilhamento e armazenamento</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-12-apostila-compartilhamento.pdf" download>Baixar<span class="so-leitor"> Compartilhamento e armazenamento</span></a>
+          </p>
+        </li>
+        <li data-tipo="apostila" data-busca="Servidores de rede Apostila Redes de Computadores">
+          <h3>Servidores de rede</h3>
+          <p class="info"><span class="selo">Apostila</span> PDF &middot; 246 KB<span class="onde"> &middot; Redes de Computadores</span></p>
+          <p class="acoes">
+            <a class="abrir" href="disciplinas/redes-de-computadores/rc-13-apostila-servidores.pdf">Abrir<span class="so-leitor"> Servidores de rede</span></a>
+            <a class="baixar" href="disciplinas/redes-de-computadores/rc-13-apostila-servidores.pdf" download>Baixar<span class="so-leitor"> Servidores de rede</span></a>
+          </p>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer>E.E.E.P. Lúcia Helena Viana Ribeiro &middot; Prof. Francisco Ericson Cornélio da Costa<br>Atualizado em 01 de janeiro de 2027</footer>
+</div>
+<script>
+(function () {
+  var campo = document.getElementById('busca');
+  var status = document.getElementById('status');
+  var inicio = document.getElementById('inicio');
+  var secoes = [].slice.call(document.querySelectorAll('.disciplina'));
+
+  function limpar(t) {
+    return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+
+  function mostrar() {
+    var palavras = limpar(campo.value).split(/\s+/).filter(Boolean);
+    var buscando = palavras.length > 0;
+    var id = location.hash.replace(/^#\/?/, '');
+    var atual = secoes.filter(function (s) { return s.dataset.id === id; })[0];
+    var achados = 0;
+
+    document.body.classList.toggle('buscando', buscando);
+    inicio.hidden = buscando || !!atual;
+
+    secoes.forEach(function (s) {
+      [].forEach.call(s.querySelectorAll('details'), function (d) {
+        if (buscando && d.dataset.antes === undefined) d.dataset.antes = d.open ? '1' : '';
+        if (!buscando && d.dataset.antes !== undefined) { d.open = !!d.dataset.antes; delete d.dataset.antes; }
+      });
+      var marcado = s.querySelector('[aria-pressed="true"]');
+      var tipo = marcado ? marcado.dataset.tipo : '';
+      var visiveis = 0;
+      [].forEach.call(s.querySelectorAll('li'), function (li) {
+        var texto = limpar(li.dataset.busca);
+        var ok = buscando
+          ? palavras.every(function (p) { return texto.indexOf(p) > -1; })
+          : !tipo || li.dataset.tipo === tipo;
+        li.hidden = !ok;
+        if (ok) visiveis++;
+      });
+      [].forEach.call(s.querySelectorAll('details'), function (d) {
+        var tem = !!d.querySelector('li:not([hidden])');
+        d.hidden = buscando && !tem;
+        if (buscando) d.open = tem;
+      });
+      s.hidden = buscando ? visiveis === 0 : s !== atual;
+      if (buscando) achados += visiveis;
+    });
+
+    status.textContent = !buscando ? ''
+      : achados ? achados + (achados === 1 ? ' resultado' : ' resultados')
+      : 'Nada encontrado para "' + campo.value.trim() + '". Tente outra palavra, como SQL ou lista.';
+    document.title = atual && !buscando ? atual.querySelector('h2').textContent + ' · Materiais de aula' : 'Materiais de aula';
+    return atual;
+  }
+
+  campo.addEventListener('input', mostrar);
+  campo.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { campo.value = ''; mostrar(); }
+  });
+  document.addEventListener('click', function (e) {
+    var botao = e.target.closest('.filtros button');
+    if (!botao) return;
+    [].forEach.call(botao.parentNode.children, function (b) { b.setAttribute('aria-pressed', String(b === botao)); });
+    mostrar();
+  });
+  window.addEventListener('hashchange', function () {
+    campo.value = '';
+    var atual = mostrar();
+    window.scrollTo(0, 0);
+    if (atual) atual.querySelector('h2').focus({ preventScroll: true });
+  });
+  mostrar();
+})();
+</script>
+</body>
+</html>

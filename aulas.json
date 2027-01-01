@@ -1,0 +1,2105 @@
+{
+  "fonte": {
+    "repositorio": "euericsoncosta/Disciplinas",
+    "commit": null
+  },
+  "bases": {
+    "pages": "https://euericsoncosta.github.io/Disciplinas/",
+    "github": "https://github.com/euericsoncosta/Disciplinas/blob/main/",
+    "zip": "https://github.com/euericsoncosta/Disciplinas/archive/refs/heads/main.zip"
+  },
+  "disciplinas": [
+    {
+      "id": "programacao-web-js",
+      "titulo": "Programação Web com JavaScript",
+      "tipo": "modulo",
+      "readme": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/README.md",
+      "repositorio": "https://github.com/euericsoncosta/Disciplinas/tree/main/programacao-web-js",
+      "zip": "https://github.com/euericsoncosta/Disciplinas/archive/refs/heads/main.zip",
+      "totalAulas": 80,
+      "grupos": [
+        {
+          "tipo": "modulo",
+          "numero": 1,
+          "titulo": "Introdução e primeiro script",
+          "pasta": "programacao-web-js/modulo-01-introducao",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/slides/index.html",
+          "aulas": [
+            {
+              "numero": 1,
+              "titulo": "Introdução ao JavaScript",
+              "pasta": "programacao-web-js/modulo-01-introducao/aula-01-introducao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-01-introducao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/aula-01-introducao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 2,
+              "titulo": "Criando um projeto, script interno e externo, hello world",
+              "pasta": "programacao-web-js/modulo-01-introducao/aula-02-primeiro-script",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-02-primeiro-script/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/aula-02-primeiro-script/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 3,
+              "titulo": "Atividade: primeiro script",
+              "pasta": "programacao-web-js/modulo-01-introducao/aula-03-atividade",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-03-atividade/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-01-introducao/aula-03-atividade/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 4,
+              "titulo": "Correção da atividade",
+              "pasta": "programacao-web-js/modulo-01-introducao/aula-04-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-01-introducao/aula-04-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 2,
+          "titulo": "Variáveis e tipos primitivos",
+          "pasta": "programacao-web-js/modulo-02-variaveis-e-tipos",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/slides/index.html",
+          "aulas": [
+            {
+              "numero": 5,
+              "titulo": "Conceito de variáveis, variáveis dinâmicas, let e const",
+              "pasta": "programacao-web-js/modulo-02-variaveis-e-tipos/aula-05-variaveis",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-05-variaveis/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/aula-05-variaveis/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 6,
+              "titulo": "Tipos primitivos, concatenação e interpolação",
+              "pasta": "programacao-web-js/modulo-02-variaveis-e-tipos/aula-06-tipos-primitivos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-06-tipos-primitivos/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/aula-06-tipos-primitivos/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 7,
+              "titulo": "Atividade: variáveis e tipos",
+              "pasta": "programacao-web-js/modulo-02-variaveis-e-tipos/aula-07-atividade",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-07-atividade/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-02-variaveis-e-tipos/aula-07-atividade/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 8,
+              "titulo": "Correção da atividade",
+              "pasta": "programacao-web-js/modulo-02-variaveis-e-tipos/aula-08-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-02-variaveis-e-tipos/aula-08-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 3,
+          "titulo": "Operadores matemáticos e saída no HTML",
+          "pasta": "programacao-web-js/modulo-03-operadores-e-saida-no-html",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/slides/index.html",
+          "aulas": [
+            {
+              "numero": 9,
+              "titulo": "Operadores matemáticos",
+              "pasta": "programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-09-operadores-matematicos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-09-operadores-matematicos/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-09-operadores-matematicos/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 10,
+              "titulo": "Precedência, cálculo de IMC e imprimir dados no HTML",
+              "pasta": "programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-10-precedencia-e-imc",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-10-precedencia-e-imc/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-10-precedencia-e-imc/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 11,
+              "titulo": "Atividade: operadores e resultado na página",
+              "pasta": "programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-11-atividade",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-11-atividade/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-11-atividade/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 12,
+              "titulo": "Correção da atividade",
+              "pasta": "programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-12-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-03-operadores-e-saida-no-html/aula-12-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 4,
+          "titulo": "Comparação, lógicos e ternário",
+          "pasta": "programacao-web-js/modulo-04-comparacao-logicos-ternario",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/slides/index.html",
+          "aulas": [
+            {
+              "numero": 13,
+              "titulo": "Operadores de comparação",
+              "pasta": "programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-13-operadores-de-comparacao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-13-operadores-de-comparacao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-13-operadores-de-comparacao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 14,
+              "titulo": "Operadores lógicos e tabela verdade",
+              "pasta": "programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-14-operadores-logicos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-14-operadores-logicos/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-14-operadores-logicos/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 15,
+              "titulo": "Operador ternário",
+              "pasta": "programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-15-ternario",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-15-ternario/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-15-ternario/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 16,
+              "titulo": "Atividade e correção: comparação, lógicos e ternário",
+              "pasta": "programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-16-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-16-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-04-comparacao-logicos-ternario/aula-16-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 5,
+          "titulo": "Condicionais",
+          "pasta": "programacao-web-js/modulo-05-condicionais",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/slides/index.html",
+          "aulas": [
+            {
+              "numero": 17,
+              "titulo": "Condição if: algoritmo de votos",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-17-if-algoritmo-de-votos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-17-if-algoritmo-de-votos/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-17-if-algoritmo-de-votos/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 18,
+              "titulo": "Atividade e correção: if",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-18-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-18-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-18-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 19,
+              "titulo": "if e else: melhorando o algoritmo de votos",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-19-if-e-else",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-19-if-e-else/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-19-if-e-else/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 20,
+              "titulo": "Atividade e correção: if e else",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-20-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-20-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-20-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 21,
+              "titulo": "if, else if e else: dias da semana",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-21-else-if-dias-semana",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-21-else-if-dias-semana/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-21-else-if-dias-semana/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 22,
+              "titulo": "Atividade e correção: else if",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-22-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-22-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-22-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 23,
+              "titulo": "switch: dias da semana",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-23-switch-dias-semana",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-23-switch-dias-semana/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-23-switch-dias-semana/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 24,
+              "titulo": "Atividade e correção: switch",
+              "pasta": "programacao-web-js/modulo-05-condicionais/aula-24-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-05-condicionais/aula-24-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-05-condicionais/aula-24-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 6,
+          "titulo": "Repetição",
+          "pasta": "programacao-web-js/modulo-06-repeticao",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/slides/index.html",
+          "aulas": [
+            {
+              "numero": 25,
+              "titulo": "while: criando um contador",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-25-while-contador",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-25-while-contador/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-25-while-contador/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 26,
+              "titulo": "Atividade e correção: while",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-26-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-26-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-26-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 27,
+              "titulo": "for: criando um contador",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-27-for-contador",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-27-for-contador/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-27-for-contador/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 28,
+              "titulo": "Atividade e correção: for",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-28-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-28-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-28-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 29,
+              "titulo": "Atividade em dupla ou trio: simulador de parcelamento",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-29-atividade-em-grupo",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-29-atividade-em-grupo/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-29-atividade-em-grupo/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 30,
+              "titulo": "Correção da atividade em grupo",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-30-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-30-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 31,
+              "titulo": "Atividade em dupla ou trio: boletim e plano de recuperação",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-31-atividade-em-grupo",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-31-atividade-em-grupo/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-06-repeticao/aula-31-atividade-em-grupo/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 32,
+              "titulo": "Correção da atividade em grupo",
+              "pasta": "programacao-web-js/modulo-06-repeticao/aula-32-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-06-repeticao/aula-32-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 7,
+          "titulo": "Funções",
+          "pasta": "programacao-web-js/modulo-07-funcoes",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/slides/index.html",
+          "aulas": [
+            {
+              "numero": 33,
+              "titulo": "Funções: o que são e por que usar",
+              "pasta": "programacao-web-js/modulo-07-funcoes/aula-33-funcoes-declaracao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-33-funcoes-declaracao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/aula-33-funcoes-declaracao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 34,
+              "titulo": "Funções sem parâmetros e com parâmetros",
+              "pasta": "programacao-web-js/modulo-07-funcoes/aula-34-funcoes-com-parametros",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-34-funcoes-com-parametros/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/aula-34-funcoes-com-parametros/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 35,
+              "titulo": "Atividade: funções",
+              "pasta": "programacao-web-js/modulo-07-funcoes/aula-35-atividade",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-35-atividade/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-07-funcoes/aula-35-atividade/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 36,
+              "titulo": "Correção da atividade de funções",
+              "pasta": "programacao-web-js/modulo-07-funcoes/aula-36-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-07-funcoes/aula-36-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 8,
+          "titulo": "Formulários",
+          "pasta": "programacao-web-js/modulo-08-formularios",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/slides/index.html",
+          "aulas": [
+            {
+              "numero": 37,
+              "titulo": "Formulário: form, fieldset, legend, label e input text",
+              "pasta": "programacao-web-js/modulo-08-formularios/aula-37-form-e-input-text",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-37-form-e-input-text/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-37-form-e-input-text/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 38,
+              "titulo": "Formulário: email, password e number",
+              "pasta": "programacao-web-js/modulo-08-formularios/aula-38-email-password-number",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-38-email-password-number/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-38-email-password-number/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 39,
+              "titulo": "Formulário: radio, data e hora, file e textarea",
+              "pasta": "programacao-web-js/modulo-08-formularios/aula-39-radio-data-file-textarea",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-39-radio-data-file-textarea/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-39-radio-data-file-textarea/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 40,
+              "titulo": "Atividade e correção: formulários",
+              "pasta": "programacao-web-js/modulo-08-formularios/aula-40-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-08-formularios/aula-40-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-08-formularios/aula-40-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 9,
+          "titulo": "Git e GitHub",
+          "pasta": "programacao-web-js/modulo-09-git-e-github",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-09-git-e-github/slides/index.html",
+          "aulas": [
+            {
+              "numero": 41,
+              "titulo": "Sistemas de versionamento, GitHub e terminal",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-41-versionamento-github-terminal",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-41-versionamento-github-terminal/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 42,
+              "titulo": "Criando uma conta no GitHub",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-42-conta-no-github",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-42-conta-no-github/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 43,
+              "titulo": "Conferindo o Git e criando um projeto no GitHub",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-43-git-instalacao-e-projeto",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-43-git-instalacao-e-projeto/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 44,
+              "titulo": "Git no VS Code",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-44-git-no-vscode",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-44-git-no-vscode/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 45,
+              "titulo": "git init, git status e git add",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-45-init-status-add",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-45-init-status-add/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 46,
+              "titulo": "git commit, git remote e git push",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-46-commit-remote-push",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-46-commit-remote-push/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 47,
+              "titulo": "Atividade: minha atividade no GitHub",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-47-atividade",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-47-atividade/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 48,
+              "titulo": "Correção da atividade de Git e GitHub",
+              "pasta": "programacao-web-js/modulo-09-git-e-github/aula-48-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-09-git-e-github/aula-48-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 10,
+          "titulo": "Vetores",
+          "pasta": "programacao-web-js/modulo-10-vetores",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/slides/index.html",
+          "aulas": [
+            {
+              "numero": 49,
+              "titulo": "Vetores: elementos e índices",
+              "pasta": "programacao-web-js/modulo-10-vetores/aula-49-vetores-elementos-indices",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-49-vetores-elementos-indices/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-49-vetores-elementos-indices/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 50,
+              "titulo": "Vetor com 3 nomes: imprimir um e imprimir todos",
+              "pasta": "programacao-web-js/modulo-10-vetores/aula-50-vetor-imprimir-todos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-50-vetor-imprimir-todos/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-50-vetor-imprimir-todos/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 51,
+              "titulo": "Vetores: concatenar, mudar e remover",
+              "pasta": "programacao-web-js/modulo-10-vetores/aula-51-concatenar-mudar-remover",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-51-concatenar-mudar-remover/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-51-concatenar-mudar-remover/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 52,
+              "titulo": "Atividade e correção: vetores",
+              "pasta": "programacao-web-js/modulo-10-vetores/aula-52-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-10-vetores/aula-52-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-10-vetores/aula-52-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 11,
+          "titulo": "Objetos",
+          "pasta": "programacao-web-js/modulo-11-objetos",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/slides/index.html",
+          "aulas": [
+            {
+              "numero": 53,
+              "titulo": "Objetos: atributos e valores",
+              "pasta": "programacao-web-js/modulo-11-objetos/aula-53-objetos-atributos-valores",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-53-objetos-atributos-valores/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-53-objetos-atributos-valores/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 54,
+              "titulo": "Objeto com nome e idade: imprimir o objeto e um atributo",
+              "pasta": "programacao-web-js/modulo-11-objetos/aula-54-objeto-nome-idade",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-54-objeto-nome-idade/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-54-objeto-nome-idade/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 55,
+              "titulo": "Objetos: concatenar, mudar atributo e tira-dúvidas",
+              "pasta": "programacao-web-js/modulo-11-objetos/aula-55-objeto-concatenar-alterar",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-55-objeto-concatenar-alterar/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-55-objeto-concatenar-alterar/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 56,
+              "titulo": "Atividade e correção: objetos",
+              "pasta": "programacao-web-js/modulo-11-objetos/aula-56-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-11-objetos/aula-56-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-11-objetos/aula-56-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 12,
+          "titulo": "Percorrendo vetores e objetos",
+          "pasta": "programacao-web-js/modulo-12-percorrendo-vetores-e-objetos",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/slides/index.html",
+          "aulas": [
+            {
+              "numero": 57,
+              "titulo": "for of: percorrendo um vetor",
+              "pasta": "programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-57-for-of-vetor",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-57-for-of-vetor/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-57-for-of-vetor/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 58,
+              "titulo": "for in: percorrendo um objeto",
+              "pasta": "programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-58-for-in-objeto",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-58-for-in-objeto/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-58-for-in-objeto/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 59,
+              "titulo": "Objetos dentro de um vetor",
+              "pasta": "programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-59-vetor-de-objetos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-59-vetor-de-objetos/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-59-vetor-de-objetos/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 60,
+              "titulo": "Atividade e correção: inventário do laboratório",
+              "pasta": "programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-60-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-60-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-12-percorrendo-vetores-e-objetos/aula-60-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 13,
+          "titulo": "Eventos",
+          "pasta": "programacao-web-js/modulo-13-eventos",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/slides/index.html",
+          "aulas": [
+            {
+              "numero": 61,
+              "titulo": "Eventos: o que são e os mais comuns",
+              "pasta": "programacao-web-js/modulo-13-eventos/aula-61-o-que-e-evento",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-61-o-que-e-evento/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-61-o-que-e-evento/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 62,
+              "titulo": "alert: texto, variável, concatenação e interpolação",
+              "pasta": "programacao-web-js/modulo-13-eventos/aula-62-alert-e-concatenacao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-62-alert-e-concatenacao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-62-alert-e-concatenacao/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 63,
+              "titulo": "Botão com onclick chamando o alert",
+              "pasta": "programacao-web-js/modulo-13-eventos/aula-63-botao-onclick-alert",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-63-botao-onclick-alert/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-63-botao-onclick-alert/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 64,
+              "titulo": "Atividade e correção: eventos e alert",
+              "pasta": "programacao-web-js/modulo-13-eventos/aula-64-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-13-eventos/aula-64-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-13-eventos/aula-64-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 14,
+          "titulo": "DOM",
+          "pasta": "programacao-web-js/modulo-14-dom",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/slides/index.html",
+          "aulas": [
+            {
+              "numero": 65,
+              "titulo": "O que é a DOM",
+              "pasta": "programacao-web-js/modulo-14-dom/aula-65-o-que-e-dom",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-65-o-que-e-dom/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-65-o-que-e-dom/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 66,
+              "titulo": "Selecionando um elemento com querySelector",
+              "pasta": "programacao-web-js/modulo-14-dom/aula-66-selecionando-com-queryselector",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-66-selecionando-com-queryselector/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-66-selecionando-com-queryselector/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 67,
+              "titulo": "Título por id, parágrafo por classe, console e alterações",
+              "pasta": "programacao-web-js/modulo-14-dom/aula-67-titulo-id-paragrafo-classe",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-67-titulo-id-paragrafo-classe/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-67-titulo-id-paragrafo-classe/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 68,
+              "titulo": "Atividade e correção: eventos e DOM",
+              "pasta": "programacao-web-js/modulo-14-dom/aula-68-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-14-dom/aula-68-atividade-e-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-14-dom/aula-68-atividade-e-correcao/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 15,
+          "titulo": "Projeto: cadastro de alunos",
+          "pasta": "programacao-web-js/modulo-15-projeto-cadastro",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/slides/index.html",
+          "aulas": [
+            {
+              "numero": 69,
+              "titulo": "Projeto de cadastro: apresentação e página",
+              "pasta": "programacao-web-js/modulo-15-projeto-cadastro/aula-69-explicando-o-projeto",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-69-explicando-o-projeto/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro"
+            },
+            {
+              "numero": 70,
+              "titulo": "Projeto de cadastro: atividade, parte 1",
+              "pasta": "programacao-web-js/modulo-15-projeto-cadastro/aula-70-atividade-parte-1",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-70-atividade-parte-1/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro"
+            },
+            {
+              "numero": 71,
+              "titulo": "Projeto de cadastro: atividade, parte 2",
+              "pasta": "programacao-web-js/modulo-15-projeto-cadastro/aula-71-atividade-parte-2",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-71-atividade-parte-2/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro"
+            },
+            {
+              "numero": 72,
+              "titulo": "Projeto de cadastro: correção",
+              "pasta": "programacao-web-js/modulo-15-projeto-cadastro/aula-72-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-15-projeto-cadastro/aula-72-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-15-projeto-cadastro/projeto-cadastro"
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 16,
+          "titulo": "Projeto Currículo",
+          "pasta": "programacao-web-js/modulo-16-projeto-curriculo",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/slides/index.html",
+          "aulas": [
+            {
+              "numero": 73,
+              "titulo": "Projeto Currículo: apresentação, obter o projeto e abrir no VS Code",
+              "pasta": "programacao-web-js/modulo-16-projeto-curriculo/aula-73-explicando-o-projeto",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-73-explicando-o-projeto/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo"
+            },
+            {
+              "numero": 74,
+              "titulo": "Projeto Currículo: atividade, parte 1",
+              "pasta": "programacao-web-js/modulo-16-projeto-curriculo/aula-74-atividade-parte-1",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-74-atividade-parte-1/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo"
+            },
+            {
+              "numero": 75,
+              "titulo": "Projeto Currículo: atividade, parte 2",
+              "pasta": "programacao-web-js/modulo-16-projeto-curriculo/aula-75-atividade-parte-2",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-75-atividade-parte-2/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo"
+            },
+            {
+              "numero": 76,
+              "titulo": "Projeto Currículo: correção",
+              "pasta": "programacao-web-js/modulo-16-projeto-curriculo/aula-76-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-16-projeto-curriculo/aula-76-correcao/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo/index.html",
+              "folhas": [],
+              "exemplos": [],
+              "paginaCompartilhada": "programacao-web-js/modulo-16-projeto-curriculo/projeto-curriculo"
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 17,
+          "titulo": "Hospedagem e GitHub Pages",
+          "pasta": "programacao-web-js/modulo-17-hospedagem-github-pages",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-17-hospedagem-github-pages/slides/index.html",
+          "aulas": [
+            {
+              "numero": 77,
+              "titulo": "Servidor, hospedagem e GitHub Pages",
+              "pasta": "programacao-web-js/modulo-17-hospedagem-github-pages/aula-77-servidor-hospedagem-pages",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-77-servidor-hospedagem-pages/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 78,
+              "titulo": "Configurando o GitHub Pages: publicando o seu currículo",
+              "pasta": "programacao-web-js/modulo-17-hospedagem-github-pages/aula-78-configurando-o-github-pages",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-78-configurando-o-github-pages/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 79,
+              "titulo": "Tira-dúvidas: revisão guiada",
+              "pasta": "programacao-web-js/modulo-17-hospedagem-github-pages/aula-79-tira-duvidas-revisao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-79-tira-duvidas-revisao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 80,
+              "titulo": "Tira-dúvidas: desafios opcionais",
+              "pasta": "programacao-web-js/modulo-17-hospedagem-github-pages/aula-80-desafios-opcionais",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-17-hospedagem-github-pages/aula-80-desafios-opcionais/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-17-hospedagem-github-pages/aula-80-desafios-opcionais/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laboratorio-de-software",
+      "titulo": "Laboratório de Software",
+      "tipo": "modulo",
+      "readme": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/README.md",
+      "repositorio": "https://github.com/euericsoncosta/Disciplinas/tree/main/laboratorio-de-software",
+      "zip": "https://github.com/euericsoncosta/Disciplinas/archive/refs/heads/main.zip",
+      "totalAulas": 60,
+      "grupos": [
+        {
+          "tipo": "modulo",
+          "numero": 1,
+          "titulo": "Planejamento de projetos",
+          "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-01-planejamento-de-projetos/slides/index.html",
+          "aulas": [
+            {
+              "numero": 1,
+              "titulo": "Apresentação da disciplina e instalação",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-01-apresentacao-e-instalacao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-01-apresentacao-e-instalacao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 2,
+              "titulo": "Metodologias de projeto",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-02-metodologias-de-projeto",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-02-metodologias-de-projeto/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 3,
+              "titulo": "Gestão do tempo",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-03-gestao-do-tempo",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-03-gestao-do-tempo/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 4,
+              "titulo": "Trabalho em equipe",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-04-trabalho-em-equipe",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-04-trabalho-em-equipe/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 5,
+              "titulo": "Plano de projeto",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-05-plano-de-projeto",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-05-plano-de-projeto/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 6,
+              "titulo": "Fases do desenvolvimento",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-06-fases-de-desenvolvimento",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-06-fases-de-desenvolvimento/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 7,
+              "titulo": "Painel de desenvolvimento",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-07-painel-de-desenvolvimento",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-07-painel-de-desenvolvimento/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 8,
+              "titulo": "Atividade: plano de projeto",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-08-atividade-plano-de-projeto",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-08-atividade-plano-de-projeto/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 9,
+              "titulo": "Atividade: painel, e correção",
+              "pasta": "laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-09-atividade-e-correcao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-01-planejamento-de-projetos/aula-09-atividade-e-correcao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 2,
+          "titulo": "Análise do sistema e API",
+          "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-02-analise-do-sistema/slides/index.html",
+          "aulas": [
+            {
+              "numero": 10,
+              "titulo": "Briefing da biblioteca",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-10-briefing-da-biblioteca",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-10-briefing-da-biblioteca/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 11,
+              "titulo": "Requisitos e casos de uso",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-11-requisitos-casos-de-uso",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-11-requisitos-casos-de-uso/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 12,
+              "titulo": "Modelagem conceitual",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-12-modelagem-conceitual",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-12-modelagem-conceitual/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 13,
+              "titulo": "Modelagem lógica",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-13-modelagem-logica",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-13-modelagem-logica/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 14,
+              "titulo": "Dicionário de dados",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-14-dicionario-de-dados",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-14-dicionario-de-dados/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 15,
+              "titulo": "Banco e API rodando",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-15-banco-e-api-rodando",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-15-banco-e-api-rodando/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 16,
+              "titulo": "Documentação e endpoints",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-16-documentacao-e-endpoints",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-16-documentacao-e-endpoints/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 17,
+              "titulo": "Login, token e atividade",
+              "pasta": "laboratorio-de-software/modulo-02-analise-do-sistema/aula-17-login-token-e-atividade",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-02-analise-do-sistema/aula-17-login-token-e-atividade/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 3,
+          "titulo": "JavaScript moderno",
+          "pasta": "laboratorio-de-software/modulo-03-javascript-moderno",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-03-javascript-moderno/slides/index.html",
+          "aulas": [
+            {
+              "numero": 18,
+              "titulo": "Revisão: variáveis, condicionais e laços",
+              "pasta": "laboratorio-de-software/modulo-03-javascript-moderno/aula-18-revisao-variaveis-condicionais-lacos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-18-revisao-variaveis-condicionais-lacos/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 19,
+              "titulo": "Revisão: funções, vetores e objetos",
+              "pasta": "laboratorio-de-software/modulo-03-javascript-moderno/aula-19-revisao-funcoes-vetores-objetos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-19-revisao-funcoes-vetores-objetos/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 20,
+              "titulo": "Arrow function",
+              "pasta": "laboratorio-de-software/modulo-03-javascript-moderno/aula-20-arrow-function",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-20-arrow-function/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 21,
+              "titulo": "`map` e `filter`",
+              "pasta": "laboratorio-de-software/modulo-03-javascript-moderno/aula-21-map-e-filter",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-21-map-e-filter/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 22,
+              "titulo": "Desestruturação e spread",
+              "pasta": "laboratorio-de-software/modulo-03-javascript-moderno/aula-22-desestruturacao-e-spread",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-22-desestruturacao-e-spread/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 23,
+              "titulo": "Módulos: `import` e `export`",
+              "pasta": "laboratorio-de-software/modulo-03-javascript-moderno/aula-23-import-e-export",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-23-import-e-export/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 24,
+              "titulo": "`fetch`, `async` e `await`",
+              "pasta": "laboratorio-de-software/modulo-03-javascript-moderno/aula-24-fetch-async-await",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-03-javascript-moderno/aula-24-fetch-async-await/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 4,
+          "titulo": "Base do React",
+          "pasta": "laboratorio-de-software/modulo-04-base-do-react",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-04-base-do-react/slides/index.html",
+          "aulas": [
+            {
+              "numero": 25,
+              "titulo": "Projeto com Vite, componente e JSX",
+              "pasta": "laboratorio-de-software/modulo-04-base-do-react/aula-25-projeto-com-vite",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-25-projeto-com-vite/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 26,
+              "titulo": "Props e listas: `map` e `key`",
+              "pasta": "laboratorio-de-software/modulo-04-base-do-react/aula-26-props-e-listas",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-26-props-e-listas/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 27,
+              "titulo": "Estado e eventos: `useState`",
+              "pasta": "laboratorio-de-software/modulo-04-base-do-react/aula-27-estado-e-eventos",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-27-estado-e-eventos/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 28,
+              "titulo": "Renderização condicional e formulário controlado",
+              "pasta": "laboratorio-de-software/modulo-04-base-do-react/aula-28-condicoes-e-formulario",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-28-condicoes-e-formulario/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 29,
+              "titulo": "`useEffect`: buscar dados da API",
+              "pasta": "laboratorio-de-software/modulo-04-base-do-react/aula-29-useeffect-buscar-dados",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-29-useeffect-buscar-dados/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 30,
+              "titulo": "Atividade: ler, prever e alterar",
+              "pasta": "laboratorio-de-software/modulo-04-base-do-react/aula-30-atividade-ler-e-alterar",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-04-base-do-react/aula-30-atividade-ler-e-alterar/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 5,
+          "titulo": "Trabalhando com IA",
+          "pasta": "laboratorio-de-software/modulo-05-trabalhando-com-ia",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-05-trabalhando-com-ia/slides/index.html",
+          "aulas": [
+            {
+              "numero": 31,
+              "titulo": "Antes de usar a IA: regras, limites e o primeiro pedido",
+              "pasta": "laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-31-antes-de-usar-ia",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-31-antes-de-usar-ia/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 32,
+              "titulo": "Ler, testar e corrigir o que a IA escreveu",
+              "pasta": "laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-32-ler-testar-corrigir",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-32-ler-testar-corrigir/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 33,
+              "titulo": "O ciclo completo e o registro de pedidos",
+              "pasta": "laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-33-ciclo-e-registro",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-05-trabalhando-com-ia/aula-33-ciclo-e-registro/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 6,
+          "titulo": "Projeto guiado Biblioteca",
+          "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-06-projeto-biblioteca/slides/index.html",
+          "aulas": [
+            {
+              "numero": 34,
+              "titulo": "Projeto e tela de login",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-34-projeto-e-login",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-34-projeto-e-login/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 35,
+              "titulo": "Guardar e enviar o token",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-35-guardar-e-enviar-token",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-35-guardar-e-enviar-token/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 36,
+              "titulo": "Layout e painel inicial",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-36-layout-e-painel",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-36-layout-e-painel/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 37,
+              "titulo": "Alunos: listar",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-37-alunos-listar",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-37-alunos-listar/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 38,
+              "titulo": "Alunos: cadastrar",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-38-alunos-cadastrar",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-38-alunos-cadastrar/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 39,
+              "titulo": "Alunos: editar",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-39-alunos-editar",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-39-alunos-editar/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 40,
+              "titulo": "Alunos: excluir",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-40-alunos-excluir",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-40-alunos-excluir/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 41,
+              "titulo": "Atividade: Livros (parte 1)",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-41-atividade-livros-parte-1",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-41-atividade-livros-parte-1/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 42,
+              "titulo": "Atividade: Livros (parte 2)",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-42-atividade-livros-parte-2",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-42-atividade-livros-parte-2/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 43,
+              "titulo": "Correção da atividade de Livros",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-43-correcao-livros",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-43-correcao-livros/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 44,
+              "titulo": "Ajustes, mensagens, testes e treino da defesa",
+              "pasta": "laboratorio-de-software/modulo-06-projeto-biblioteca/aula-44-ajustes-testes-e-defesa",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-06-projeto-biblioteca/aula-44-ajustes-testes-e-defesa/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 7,
+          "titulo": "Projeto das equipes",
+          "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-07-projeto-das-equipes/slides/index.html",
+          "aulas": [
+            {
+              "numero": 45,
+              "titulo": "Escolha da API, equipes e papéis",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-45-api-equipes-e-papeis",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-45-api-equipes-e-papeis/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 46,
+              "titulo": "Conflito no Git, plano e painel do projeto da equipe",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-46-conflito-plano-e-painel",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-46-conflito-plano-e-painel/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 47,
+              "titulo": "Requisitos e regras do projeto da equipe",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-47-requisitos-e-regras",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-47-requisitos-e-regras/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 48,
+              "titulo": "Tabela de testes e primeira entrega parcial",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-48-testes-e-primeira-entrega",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-48-testes-e-primeira-entrega/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 49,
+              "titulo": "Base, login e sessão",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-49-base-login-e-sessao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-49-base-login-e-sessao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 50,
+              "titulo": "Layout, painel e a primeira listagem",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-50-layout-painel-e-listagem",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-50-layout-painel-e-listagem/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 51,
+              "titulo": "Cadastro, edição e exclusão",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-51-cadastro-edicao-exclusao",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-51-cadastro-edicao-exclusao/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 52,
+              "titulo": "Entrega parcial 2",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-52-entrega-parcial-2",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-52-entrega-parcial-2/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 53,
+              "titulo": "Ações de estado, tela principal e extras",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-53-acoes-tela-e-extras",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-53-acoes-tela-e-extras/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 54,
+              "titulo": "Regra de negócio na tela",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-54-regras-de-negocio",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-54-regras-de-negocio/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 55,
+              "titulo": "Testes, mensagens e ajustes",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-55-testes-e-ajustes",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-55-testes-e-ajustes/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 56,
+              "titulo": "Entrega parcial 3: o projeto completo",
+              "pasta": "laboratorio-de-software/modulo-07-projeto-das-equipes/aula-56-entrega-parcial-3",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-07-projeto-das-equipes/aula-56-entrega-parcial-3/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
+        {
+          "tipo": "modulo",
+          "numero": 8,
+          "titulo": "Fechamento",
+          "pasta": "laboratorio-de-software/modulo-08-fechamento",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/laboratorio-de-software/modulo-08-fechamento/slides/index.html",
+          "aulas": [
+            {
+              "numero": 57,
+              "titulo": "Projeto no repositório",
+              "pasta": "laboratorio-de-software/modulo-08-fechamento/aula-57-projeto-no-repositorio",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-57-projeto-no-repositorio/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 58,
+              "titulo": "Apresentações e defesa oral, parte 1",
+              "pasta": "laboratorio-de-software/modulo-08-fechamento/aula-58-apresentacoes-e-defesa-1",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-58-apresentacoes-e-defesa-1/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 59,
+              "titulo": "Apresentações e defesa oral, parte 2",
+              "pasta": "laboratorio-de-software/modulo-08-fechamento/aula-59-apresentacoes-e-defesa-2",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-59-apresentacoes-e-defesa-2/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 60,
+              "titulo": "Feedback e encerramento",
+              "pasta": "laboratorio-de-software/modulo-08-fechamento/aula-60-feedback-e-encerramento",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/laboratorio-de-software/modulo-08-fechamento/aula-60-feedback-e-encerramento/README.md",
+              "pagina": null,
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gestao-de-startups",
+      "titulo": "Gestão de Startups",
+      "tipo": "bloco",
+      "readme": "https://github.com/euericsoncosta/Disciplinas/blob/main/gestao-de-startups/README.md",
+      "repositorio": "https://github.com/euericsoncosta/Disciplinas/tree/main/gestao-de-startups",
+      "zip": null,
+      "totalAulas": 20,
+      "grupos": [
+        {
+          "tipo": "bloco",
+          "numero": 1,
+          "titulo": "Inovar e empreender",
+          "pasta": "gestao-de-startups/bloco-01-inovar-e-empreender",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-01-inovar-e-empreender/slides/index.html",
+          "aulas": [
+            {
+              "numero": 1,
+              "titulo": "Apresentação, criatividade e inovação, ecossistema de inovação no Ceará",
+              "pasta": "gestao-de-startups/bloco-01-inovar-e-empreender/aula-01-criatividade-e-inovacao",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-01-criatividade-e-inovacao.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-01-criatividade-e-inovacao.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/01-criatividade-e-inovacao.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/01-criatividade-e-inovacao.html"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "titulo": "Empreendedorismo: por que empreender, crise e empreendedorismo social; formação das equipes",
+              "pasta": "gestao-de-startups/bloco-01-inovar-e-empreender/aula-02-empreender-e-equipes",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (capa e índice)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/portfolio/capa-e-indice.html",
+                  "arquivo": "gestao-de-startups/portfolio/capa-e-indice.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (ficha da equipe)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/portfolio/ficha-da-equipe.html",
+                  "arquivo": "gestao-de-startups/portfolio/ficha-da-equipe.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (registro de contribuição)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/portfolio/registro-de-contribuicao.html",
+                  "arquivo": "gestao-de-startups/portfolio/registro-de-contribuicao.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido (ficha da equipe)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/02-ficha-da-equipe.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/02-ficha-da-equipe.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (registro de contribuição)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/02-registro-de-contribuicao.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/02-registro-de-contribuicao.html"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "titulo": "Geração de ideias: brainstorming, associação de ideias e card sorting; tema da equipe",
+              "pasta": "gestao-de-startups/bloco-01-inovar-e-empreender/aula-03-geracao-de-ideias",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (03a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-03a-associacao-e-brainstorming.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-03a-associacao-e-brainstorming.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (03b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-03b-cartoes-e-tema.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-03b-cartoes-e-tema.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido (03a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/03a-associacao-e-brainstorming.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/03a-associacao-e-brainstorming.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (03b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/03b-cartoes-e-tema.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/03b-cartoes-e-tema.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "bloco",
+          "numero": 2,
+          "titulo": "Problema e mercado",
+          "pasta": "gestao-de-startups/bloco-02-problema-e-mercado",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-02-problema-e-mercado/slides/index.html",
+          "aulas": [
+            {
+              "numero": 4,
+              "titulo": "Necessidade, desejo e demanda; dores do consumidor; matriz necessidade x importância",
+              "pasta": "gestao-de-startups/bloco-02-problema-e-mercado/aula-04-necessidade-desejo-demanda",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-04-matriz-necessidade-importancia.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-04-matriz-necessidade-importancia.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/04-matriz-necessidade-importancia.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/04-matriz-necessidade-importancia.html"
+                }
+              ]
+            },
+            {
+              "numero": 5,
+              "titulo": "Das dores à ideia de negócio; o problema que a equipe vai resolver",
+              "pasta": "gestao-de-startups/bloco-02-problema-e-mercado/aula-05-das-dores-ao-problema",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-05-escolha-do-problema.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-05-escolha-do-problema.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/05-escolha-do-problema.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/05-escolha-do-problema.html"
+                }
+              ]
+            },
+            {
+              "numero": 6,
+              "titulo": "Análise de macroambiente e da concorrência",
+              "pasta": "gestao-de-startups/bloco-02-problema-e-mercado/aula-06-macroambiente-e-concorrencia",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (06a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-06a-macroambiente.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-06a-macroambiente.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (06b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-06b-concorrentes.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-06b-concorrentes.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido (06a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/06a-macroambiente.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/06a-macroambiente.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (06b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/06b-concorrentes.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/06b-concorrentes.html"
+                }
+              ]
+            },
+            {
+              "numero": 7,
+              "titulo": "Análise SWOT, matriz CSD e geração de insights",
+              "pasta": "gestao-de-startups/bloco-02-problema-e-mercado/aula-07-swot-csd-insights",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (07a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-07a-swot.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-07a-swot.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (07b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-07b-csd-e-insights.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-07b-csd-e-insights.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido (07a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/07a-swot.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/07a-swot.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (07b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/07b-csd-e-insights.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/07b-csd-e-insights.html"
+                }
+              ]
+            },
+            {
+              "numero": 8,
+              "titulo": "Público-alvo e persona",
+              "pasta": "gestao-de-startups/bloco-02-problema-e-mercado/aula-08-publico-alvo-e-persona",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-08-persona.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-08-persona.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/08-persona.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/08-persona.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "bloco",
+          "numero": 3,
+          "titulo": "Valor e modelo de negócio",
+          "pasta": "gestao-de-startups/bloco-03-valor-e-modelo",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-03-valor-e-modelo/slides/index.html",
+          "aulas": [
+            {
+              "numero": 9,
+              "titulo": "Proposta de valor e o canvas da proposta de valor",
+              "pasta": "gestao-de-startups/bloco-03-valor-e-modelo/aula-09-proposta-de-valor",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-09-canvas-da-proposta-de-valor.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-09-canvas-da-proposta-de-valor.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/09-canvas-da-proposta-de-valor.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/09-canvas-da-proposta-de-valor.html"
+                }
+              ]
+            },
+            {
+              "numero": 10,
+              "titulo": "Apresentação das propostas de valor, com avaliação pela turma",
+              "pasta": "gestao-de-startups/bloco-03-valor-e-modelo/aula-10-apresentando-propostas-valor",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/10-feedback-entre-equipes.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/10-feedback-entre-equipes.html"
+                }
+              ]
+            },
+            {
+              "numero": 11,
+              "titulo": "Modelagem de negócios e o Business Model Canvas (BMC)",
+              "pasta": "gestao-de-startups/bloco-03-valor-e-modelo/aula-11-modelo-de-negocios",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-11-modelo-de-negocios.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-11-modelo-de-negocios.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html"
+                }
+              ]
+            },
+            {
+              "numero": 12,
+              "titulo": "Preenchimento do modelo de negócios (BMC)",
+              "pasta": "gestao-de-startups/bloco-03-valor-e-modelo/aula-12-preenchendo-o-modelo",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (11)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-11-modelo-de-negocios.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-11-modelo-de-negocios.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (12)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-12-preco-custo-equilibrio.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-12-preco-custo-equilibrio.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido (11)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (12)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/12-preco-custo-equilibrio.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/12-preco-custo-equilibrio.html"
+                }
+              ]
+            },
+            {
+              "numero": 13,
+              "titulo": "Revisão e apresentação do modelo de negócios (BMC)",
+              "pasta": "gestao-de-startups/bloco-03-valor-e-modelo/aula-13-revisando-o-modelo",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (10)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (11)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-11-modelo-de-negocios.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-11-modelo-de-negocios.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (12)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-12-preco-custo-equilibrio.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-12-preco-custo-equilibrio.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido (11)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/11-modelo-de-negocios.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (12)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/12-preco-custo-equilibrio.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/12-preco-custo-equilibrio.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "bloco",
+          "numero": 4,
+          "titulo": "Validar e prototipar",
+          "pasta": "gestao-de-startups/bloco-04-validar-e-prototipar",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-04-validar-e-prototipar/slides/index.html",
+          "aulas": [
+            {
+              "numero": 14,
+              "titulo": "Validação de hipóteses: cartões de teste, questionário ou conversas curtas",
+              "pasta": "gestao-de-startups/bloco-04-validar-e-prototipar/aula-14-validacao-de-hipoteses",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (14a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14a-cartao-de-teste.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-14a-cartao-de-teste.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (14b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14b-roteiro-de-aplicacao.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-14b-roteiro-de-aplicacao.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (14c)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14c-registro-das-respostas.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-14c-registro-das-respostas.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido (14a)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/14a-cartao-de-teste.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/14a-cartao-de-teste.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (14b)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/14b-roteiro-de-aplicacao.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/14b-roteiro-de-aplicacao.html"
+                },
+                {
+                  "rotulo": "Exemplo preenchido (14c)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/14c-registro-das-respostas.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/14c-registro-das-respostas.html"
+                }
+              ]
+            },
+            {
+              "numero": 15,
+              "titulo": "Resultados da validação e cartões de aprendizagem",
+              "pasta": "gestao-de-startups/bloco-04-validar-e-prototipar/aula-15-resultados-e-aprendizados",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (14c)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-14c-registro-das-respostas.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-14c-registro-das-respostas.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (15)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-15-cartao-de-aprendizagem.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-15-cartao-de-aprendizagem.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/15-cartao-de-aprendizagem.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/15-cartao-de-aprendizagem.html"
+                }
+              ]
+            },
+            {
+              "numero": 16,
+              "titulo": "Design thinking e MVP: concierge, mágico de Oz e fumaça",
+              "pasta": "gestao-de-startups/bloco-04-validar-e-prototipar/aula-16-design-thinking-e-mvp",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-16-planejamento-do-mvp.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-16-planejamento-do-mvp.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/16-planejamento-do-mvp.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/16-planejamento-do-mvp.html"
+                }
+              ]
+            },
+            {
+              "numero": 17,
+              "titulo": "Construindo o MVP",
+              "pasta": "gestao-de-startups/bloco-04-validar-e-prototipar/aula-17-construindo-o-mvp",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-17-mvp-da-equipe.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-17-mvp-da-equipe.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/17-mvp-da-equipe.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/17-mvp-da-equipe.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "bloco",
+          "numero": 5,
+          "titulo": "Pitch e Demo Day",
+          "pasta": "gestao-de-startups/bloco-05-pitch-e-demo-day",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/bloco-05-pitch-e-demo-day/slides/index.html",
+          "aulas": [
+            {
+              "numero": 18,
+              "titulo": "Apresentações de impacto, o que é pitch e como montar",
+              "pasta": "gestao-de-startups/bloco-05-pitch-e-demo-day/aula-18-o-que-e-pitch",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-18-roteiro-do-pitch.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-18-roteiro-do-pitch.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/18-roteiro-do-pitch.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/18-roteiro-do-pitch.html"
+                }
+              ]
+            },
+            {
+              "numero": 19,
+              "titulo": "Treino de pitch",
+              "pasta": "gestao-de-startups/bloco-05-pitch-e-demo-day/aula-19-treino-de-pitch",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-19-ficha-de-treino-de-pitch.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-19-ficha-de-treino-de-pitch.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/19-ficha-de-treino-de-pitch.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/19-ficha-de-treino-de-pitch.html"
+                }
+              ]
+            },
+            {
+              "numero": 20,
+              "titulo": "Demo Day",
+              "pasta": "gestao-de-startups/bloco-05-pitch-e-demo-day/aula-20-demo-day",
+              "roteiro": null,
+              "pagina": null,
+              "folhas": [
+                {
+                  "rotulo": "Folha para imprimir (10)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-10-feedback-entre-equipes.html"
+                },
+                {
+                  "rotulo": "Folha para imprimir (20)",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/folhas/folha-20-preparacao-do-demo-day.html",
+                  "arquivo": "gestao-de-startups/folhas/folha-20-preparacao-do-demo-day.html"
+                }
+              ],
+              "exemplos": [
+                {
+                  "rotulo": "Exemplo preenchido",
+                  "url": "https://euericsoncosta.github.io/Disciplinas/gestao-de-startups/exemplo-startup/20-preparacao-do-demo-day.html",
+                  "arquivo": "gestao-de-startups/exemplo-startup/20-preparacao-do-demo-day.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "divergencias": []
+}
