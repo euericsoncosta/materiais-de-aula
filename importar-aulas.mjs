@@ -60,6 +60,11 @@ const arquivos = (dir) =>
 const urlPages = (...partes) => BASES.pages + partes.map((p) => p.split('/').map(encodeURIComponent).join('/')).join('/');
 const urlGithub = (...partes) => BASES.github + partes.map((p) => p.split('/').map(encodeURIComponent).join('/')).join('/');
 
+// Aulas que têm index.html, mas NÃO ganham o botão "Ver página".
+// 00.1: o index.html é o arquivo inicial que o aluno vai preencher. Ele abre quase vazio
+// (só o rodapé) e parece um erro. A 00.2 já começa com a página pronta e mantém o botão.
+const SEM_VER_PAGINA = new Set(['programacao-web-js/modulo-00-pre-web/aula-00-1-revisao-html']);
+
 const semAcento = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const palavras = (t) =>
   semAcento(t).replace(/[^a-z0-9]+/g, ' ').split(' ').filter((p) => p.length > 2 && !PARADAS.has(p));
@@ -195,7 +200,7 @@ function importarDisciplina(cfg) {
 
       if (cfg.pagina) {
         if (existsSync(join(dirAula, 'index.html'))) {
-          aula.pagina = urlPages(caminho, 'index.html');
+          aula.pagina = SEM_VER_PAGINA.has(caminho) ? null : urlPages(caminho, 'index.html');
         } else if (existsSync(arqReadme)) {
           // Pasta compartilhada: o README cita a pasta do projeto do módulo (ex.: projeto-cadastro).
           const compartilhadas = dirs(dirGrupo).filter((d) => !d.startsWith('aula-') && d !== 'slides' && existsSync(join(dirGrupo, d, 'index.html')));

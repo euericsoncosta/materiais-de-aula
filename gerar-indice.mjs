@@ -238,7 +238,7 @@ function secaoSemestre(d, estilo) {
       <a class="voltar" href="#/">&#8592; Disciplinas</a>
       <h2 tabindex="-1">${esc(d.titulo)}</h2>
       ${d.zip ? `<div class="zip">${link(d.zip, 'Baixar todas as aulas (.zip)', d.titulo, 'abrir')}
-        <p>Extraia o .zip (no computador: botão direito, “Extrair tudo”) e abra a pasta <strong>${esc(d.id)}</strong>. O arquivo traz o repositório inteiro.</p></div>` : ''}
+        <p>Extraia o .zip: no computador, clique com o botão direito e escolha “Extrair tudo” (Windows) ou “Extrair aqui” (Linux). Depois, abra a pasta <strong>${esc(d.id)}</strong>. O arquivo traz o repositório inteiro.</p></div>` : ''}
       ${d.grupos.map((g, i) => {
     const grupo = g.preparacao ? limpo(g.titulo) : `${nomeGrupo} ${g.numero} · ${limpo(g.titulo)}`;
     return `<details class="modulo"${i === 0 ? ' open' : ''}>
