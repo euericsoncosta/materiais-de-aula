@@ -240,12 +240,12 @@ function secaoSemestre(d, estilo) {
       ${d.zip ? `<div class="zip">${link(d.zip, 'Baixar todas as aulas (.zip)', d.titulo, 'abrir')}
         <p>Extraia o .zip (no computador: botão direito, “Extrair tudo”) e abra a pasta <strong>${esc(d.id)}</strong>. O arquivo traz o repositório inteiro.</p></div>` : ''}
       ${d.grupos.map((g, i) => {
-    const grupo = `${nomeGrupo} ${g.numero} · ${limpo(g.titulo)}`;
+    const grupo = g.preparacao ? limpo(g.titulo) : `${nomeGrupo} ${g.numero} · ${limpo(g.titulo)}`;
     return `<details class="modulo"${i === 0 ? ' open' : ''}>
         <summary>${esc(grupo)} <span>${g.aulas.length} aulas</span></summary>
         ${g.slides ? `<p class="acoes slides">${link(g.slides, 'Slides', grupo, 'abrir')}</p>` : ''}
         <ol class="aulas">${g.aulas.map((a) => {
-      const titulo = `Aula ${dois(a.numero)} · ${limpo(a.titulo)}`;
+      const titulo = `Aula ${a.rotulo || dois(a.numero)} · ${limpo(a.titulo)}`;
       const botoes = [
         a.roteiro && link(a.roteiro, 'Roteiro', titulo),
         a.pagina && link(a.pagina, 'Ver página', titulo),
@@ -310,7 +310,7 @@ function render(disciplinas, semestre) {
   const cartoesAulas = aulas.map((d) => `
       <li><a class="cartao destaque" href="#/${esc(d.id)}" ${estilo(d)}>
         <span class="cartao-nome">${esc(d.titulo)}</span>
-        <span class="cartao-total">${d.totalAulas} aulas</span>
+        <span class="cartao-total">${d.totalAulas} aulas${d.totalPreparacao ? ` + ${d.totalPreparacao} de preparação` : ''}</span>
       </a></li>`).join('');
   const secoesAulas = aulas.map((d) => secaoSemestre(d, estilo(d))).join('');
 

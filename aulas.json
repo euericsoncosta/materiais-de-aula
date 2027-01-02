@@ -17,7 +17,38 @@
       "repositorio": "https://github.com/euericsoncosta/Disciplinas/tree/main/programacao-web-js",
       "zip": "https://github.com/euericsoncosta/Disciplinas/archive/refs/heads/main.zip",
       "totalAulas": 80,
+      "totalPreparacao": 2,
       "grupos": [
+        {
+          "tipo": "modulo",
+          "numero": 0,
+          "preparacao": true,
+          "titulo": "Preparação",
+          "pasta": "programacao-web-js/modulo-00-pre-web",
+          "slides": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-00-pre-web/slides/index.html",
+          "aulas": [
+            {
+              "numero": 0.1,
+              "rotulo": "00.1",
+              "titulo": "Revisão de HTML",
+              "pasta": "programacao-web-js/modulo-00-pre-web/aula-00-1-revisao-html",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-00-pre-web/aula-00-1-revisao-html/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-00-pre-web/aula-00-1-revisao-html/index.html",
+              "folhas": [],
+              "exemplos": []
+            },
+            {
+              "numero": 0.2,
+              "rotulo": "00.2",
+              "titulo": "Formulários",
+              "pasta": "programacao-web-js/modulo-00-pre-web/aula-00-2-formularios",
+              "roteiro": "https://github.com/euericsoncosta/Disciplinas/blob/main/programacao-web-js/modulo-00-pre-web/aula-00-2-formularios/README.md",
+              "pagina": "https://euericsoncosta.github.io/Disciplinas/programacao-web-js/modulo-00-pre-web/aula-00-2-formularios/index.html",
+              "folhas": [],
+              "exemplos": []
+            }
+          ]
+        },
         {
           "tipo": "modulo",
           "numero": 1,
@@ -909,6 +940,7 @@
       "repositorio": "https://github.com/euericsoncosta/Disciplinas/tree/main/laboratorio-de-software",
       "zip": "https://github.com/euericsoncosta/Disciplinas/archive/refs/heads/main.zip",
       "totalAulas": 60,
+      "totalPreparacao": 0,
       "grupos": [
         {
           "tipo": "modulo",
@@ -1532,6 +1564,7 @@
       "repositorio": "https://github.com/euericsoncosta/Disciplinas/tree/main/gestao-de-startups",
       "zip": null,
       "totalAulas": 20,
+      "totalPreparacao": 0,
       "grupos": [
         {
           "tipo": "bloco",

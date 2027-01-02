@@ -84,9 +84,9 @@ const marca = (tipo, onde, detalhe) => linhasDivergentes.push({ tipo, onde, deta
 /* LEITURA DOS README                                                  */
 /* ------------------------------------------------------------------ */
 
-// "# Aula 33 – Título", "# Aula 01 · Título" (aceita – — · - :)
+// "# Aula 33 – Título", "# Aula 01 · Título" (aceita – — · - :) e "# Aula 00.1 – Título" (preparação)
 function tituloDaAula(texto) {
-  const m = texto.match(/^#\s+Aula\s+(\d+)\s*[–—·:-]\s*(.+?)\s*$/m);
+  const m = texto.match(/^#\s+Aula\s+(\d+(?:\.\d+)?)\s*[–—·:-]\s*(.+?)\s*$/m);
   return m ? { numero: Number(m[1]), titulo: m[2].trim() } : null;
 }
 
@@ -167,15 +167,17 @@ function importarDisciplina(cfg) {
       const dirAula = join(dirGrupo, pastaAula);
       const caminho = `${cfg.pasta}/${pastaGrupo}/${pastaAula}`;
       const arqReadme = join(dirAula, 'README.md');
-      const numPasta = Number(pastaAula.match(/^aula-(\d+)/)[1]);
-      const aula = { numero: numPasta, titulo: null, pasta: caminho, roteiro: null, pagina: null, folhas: [], exemplos: [] };
+      // aula-05-...  vale 5;  aula-00-1-...  vale 0.1 (aulas de preparação, mostradas como "00.1")
+      const [, inteiro, parte] = pastaAula.match(/^aula-(00(?=-\d+-)|\d+)(?:(?<=aula-00)-(\d+))?/);
+      const numPasta = Number(parte ? `${Number(inteiro)}.${parte}` : inteiro);
+      const aula = { numero: numPasta, ...(parte ? { rotulo: `${inteiro}.${parte}` } : {}), titulo: null, pasta: caminho, roteiro: null, pagina: null, folhas: [], exemplos: [] };
 
       if (existsSync(arqReadme)) {
         const texto = ler(arqReadme);
         const t = tituloDaAula(texto);
         if (t) {
           aula.titulo = t.titulo;
-          if (t.numero !== numPasta) marca('número da aula diferente da pasta', caminho, `README diz "Aula ${t.numero}", a pasta é aula-${String(numPasta).padStart(2, '0')}`);
+          if (t.numero !== numPasta) marca('número da aula diferente da pasta', caminho, `README diz "Aula ${t.numero}", a pasta é ${pastaAula}`);
           if (semelhanca(t.titulo, pastaAula) < 0.34) marca('título diverge do nome da pasta', caminho, `título "${t.titulo}" × pasta "${pastaAula}"`);
         } else {
           marca('README sem título "# Aula NN"', caminho, 'usei o nome da pasta como título provisório');
@@ -236,7 +238,9 @@ function importarDisciplina(cfg) {
     grupos.push({
       tipo: cfg.tipo,
       numero: numGrupo,
-      titulo: tituloFinal,
+      // O módulo 00 é a preparação: sem número na tela e fora da contagem de aulas.
+      ...(numGrupo === 0 ? { preparacao: true } : {}),
+      titulo: numGrupo === 0 ? tituloFinal.replace(/\s*\(.*\)$/, '') : tituloFinal,
       pasta: `${cfg.pasta}/${pastaGrupo}`,
       slides: temSlides ? urlPages(cfg.pasta, pastaGrupo, 'slides', 'index.html') : null,
       aulas,
@@ -251,7 +255,8 @@ function importarDisciplina(cfg) {
     readme: urlGithub(cfg.pasta, 'README.md'),
     repositorio: `https://github.com/${REPO}/tree/main/${cfg.pasta}`,
     zip: cfg.zip ? BASES.zip : null,
-    totalAulas: grupos.reduce((n, g) => n + g.aulas.length, 0),
+    totalAulas: grupos.reduce((n, g) => n + (g.preparacao ? 0 : g.aulas.length), 0),
+    totalPreparacao: grupos.reduce((n, g) => n + (g.preparacao ? g.aulas.length : 0), 0),
     grupos,
   };
 }
@@ -277,7 +282,7 @@ writeFileSync('aulas.json', JSON.stringify(saida, null, 2) + '\n', 'utf8');
 console.log(`\n[ok] aulas.json gerado a partir de ${raiz}${commit ? ` (commit ${commit})` : ''}`);
 for (const d of saida.disciplinas) {
   const links = d.grupos.flatMap((g) => g.aulas);
-  console.log(`  - ${d.titulo}: ${d.grupos.length} ${d.tipo === 'modulo' ? 'módulos' : 'blocos'}, ${d.totalAulas} aulas, ` +
+  console.log(`  - ${d.titulo}: ${d.grupos.filter((g) => !g.preparacao).length} ${d.tipo === 'modulo' ? 'módulos' : 'blocos'}, ${d.totalAulas} aulas${d.totalPreparacao ? ` + ${d.totalPreparacao} de preparação` : ''}, ` +
     `${d.grupos.filter((g) => g.slides).length} slides, ${links.filter((a) => a.roteiro).length} roteiros, ${links.filter((a) => a.pagina).length} páginas, ` +
     `${links.reduce((n, a) => n + a.folhas.length, 0)} folhas, ${links.reduce((n, a) => n + a.exemplos.length, 0)} exemplos`);
 }
